@@ -1,8 +1,9 @@
-# The papers of this hub, one [[paper]] per repository to be, grouped by family: the probability of
-# random graph models, their thresholds, the giant component, degree distributions and graph limits.
-# It has no families yet: the maintainer chooses them with its first papers.
+# The papers of this hub, one [[paper]] per repository to be, grouped by family: random graphs with
+# independent edges and their phase transitions, ensembles with constrained degrees, small worlds
+# and growth, graph limits, and random graphs with geometry or planted structure.
 #
-# Each formalization records the exact citation of its paper in its Phase 0, and corrects the entry
+# The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
+# formalization records the exact citation of its paper in its Phase 0, and corrects the entry
 # here.
 #
 # Fields of a paper:
@@ -30,3 +31,191 @@
 #   covered_by  what is already formalized, and where
 #   note        anything else
 #   starred     true for a starred paper, on the shorter route through the field
+
+[[family]]
+id = 1
+title = "Independent edges and phase transitions"
+
+[[family]]
+id = 2
+title = "Degree-constrained ensembles"
+
+[[family]]
+id = 3
+title = "Small worlds and growth"
+
+[[family]]
+id = 4
+title = "Graph limits"
+
+[[family]]
+id = 5
+title = "Geometry and planted structure"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Independent edges and phase transitions
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "erdos1960"
+family = 1
+order = 1
+authors = "Erdős, Rényi"
+year = "1960"
+title = "On the evolution of random graphs"
+url = "https://static.renyi.hu/~p_erdos/1960-10.pdf"
+kind = "theory"
+root = "Erdos1960"
+status = "todo"
+note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 5 (1960), 17-61."
+
+# ---------------------------------------------------------------------------------------------
+# 2. Degree-constrained ensembles
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "molloy1995"
+family = 2
+order = 1
+authors = "Molloy, Reed"
+year = "1995"
+title = "A critical point for random graphs with a given degree sequence"
+url = "https://doi.org/10.1002/rsa.3240060204"
+kind = "theory"
+root = "Molloy1995"
+status = "todo"
+
+[[paper]]
+id = "chung2002"
+family = 2
+order = 2
+authors = "Chung, Lu"
+year = "2002"
+title = "The average distances in random graphs with given expected degrees"
+url = "https://doi.org/10.1073/pnas.252631999"
+kind = "theory"
+root = "Chung2002"
+status = "todo"
+
+[[paper]]
+id = "janson2009"
+family = 2
+order = 3
+authors = "Janson"
+year = "2009"
+title = "The probability that a random multigraph is simple"
+url = "https://doi.org/10.1017/S0963548308009644"
+kind = "theory"
+root = "Janson2009"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 3. Small worlds and growth
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "watts1998"
+family = 3
+order = 1
+authors = "Watts, Strogatz"
+year = "1998"
+title = "Collective dynamics of ‘small-world’ networks"
+url = "https://doi.org/10.1038/30918"
+kind = "theory+empirical"
+root = "Watts1998"
+status = "todo"
+
+[[paper]]
+id = "barabasi1999"
+family = 3
+order = 2
+authors = "Barabási, Albert"
+year = "1999"
+title = "Emergence of scaling in random networks"
+url = "https://doi.org/10.1126/science.286.5439.509"
+kind = "theory+empirical"
+root = "Barabasi1999"
+status = "todo"
+
+[[paper]]
+id = "bollobas2001"
+family = 3
+order = 3
+authors = "Bollobás, Riordan, Spencer, Tusnády"
+year = "2001"
+title = "The degree sequence of a scale-free random graph process"
+url = "https://doi.org/10.1002/rsa.1009"
+kind = "theory"
+root = "Bollobas2001"
+status = "todo"
+builds_on = ["barabasi1999"]
+
+# ---------------------------------------------------------------------------------------------
+# 4. Graph limits
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "lovasz2006"
+family = 4
+order = 1
+authors = "Lovász, Szegedy"
+year = "2006"
+title = "Limits of dense graph sequences"
+url = "https://doi.org/10.1016/j.jctb.2006.05.002"
+kind = "theory"
+root = "Lovasz2006"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 5. Geometry and planted structure
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "krioukov2010"
+family = 5
+order = 1
+authors = "Krioukov et al."
+year = "2010"
+title = "Hyperbolic geometry of complex networks"
+url = "https://doi.org/10.1103/PhysRevE.82.036106"
+kind = "theory"
+root = "Krioukov2010"
+status = "todo"
+
+[[paper]]
+id = "kaminski2022"
+family = 5
+order = 2
+authors = "Kamiński, Pankratz, Prałat, Théberge"
+year = "2022"
+title = "Modularity of the ABCD random graph model with community structure"
+url = "https://doi.org/10.1093/comnet/cnac050"
+kind = "theory"
+root = "Kaminski2022"
+status = "todo"
+builds_on = ["abcd"]
+
+[[paper]]
+id = "balogh2023"
+family = 5
+order = 3
+authors = "Balogh, Kovács, Palla"
+year = "2023"
+title = "Maximally modular structure of growing hyperbolic networks"
+url = "https://doi.org/10.1038/s42005-023-01182-4"
+kind = "theory"
+root = "Balogh2023"
+status = "todo"
+
+[[paper]]
+id = "barrett2025"
+family = 5
+order = 4
+authors = "Barrett, Kamiński, Prałat, Théberge"
+year = "2025"
+title = "Self-similarity of communities of the ABCD model"
+url = "https://doi.org/10.1016/j.tcs.2024.115012"
+kind = "theory"
+root = "Barrett2025"
+status = "todo"
+builds_on = ["abcd"]

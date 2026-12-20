@@ -68,6 +68,7 @@ kind = "theory"
 root = "Erdos1960"
 status = "todo"
 note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 5 (1960), 17-61."
+starred = true
 
 # ---------------------------------------------------------------------------------------------
 # 2. Degree-constrained ensembles
@@ -84,6 +85,7 @@ url = "https://doi.org/10.1002/rsa.3240060204"
 kind = "theory"
 root = "Molloy1995"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "chung2002"
@@ -136,6 +138,7 @@ url = "https://doi.org/10.1126/science.286.5439.509"
 kind = "theory+empirical"
 root = "Barabasi1999"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "bollobas2001"
@@ -165,6 +168,7 @@ url = "https://doi.org/10.1016/j.jctb.2006.05.002"
 kind = "theory"
 root = "Lovasz2006"
 status = "todo"
+starred = true
 
 # ---------------------------------------------------------------------------------------------
 # 5. Geometry and planted structure

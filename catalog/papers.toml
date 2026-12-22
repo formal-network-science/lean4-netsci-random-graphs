@@ -83,7 +83,7 @@ url = "https://static.renyi.hu/~p_erdos/1960-10.pdf"
 kind = "theory"
 root = "Erdos1960"
 status = "formalized"
-commit = "99c8d61f8c9c724cf836c72f01fd7961f159f7d1"
+commit = "0d5b74b3ee5146700ccdf29cd1970a5502bbcda9"
 note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 5 (1960), 17-61."
 starred = true
 

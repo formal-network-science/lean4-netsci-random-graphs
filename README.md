@@ -24,12 +24,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 7 | 0 | 1 | 0 | 6 |
+| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 7 | 1 | 0 | 1 | 5 |
 | [2. Degree-constrained ensembles](#2-degree-constrained-ensembles) | 13 | 0 | 0 | 0 | 13 |
 | [3. Small worlds and growth](#3-small-worlds-and-growth) | 13 | 0 | 0 | 0 | 13 |
 | [4. Graph limits](#4-graph-limits) | 9 | 0 | 0 | 0 | 9 |
 | [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **52** | **0** | **1** | **0** | **51** |
+| **All** | **52** | **1** | **0** | **1** | **50** |
 
 <!-- END catalog:summary -->
 
@@ -47,8 +47,8 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Independent edges and phase transitions
 
-- [ ] ★ Erdős, Rényi (1959), [On random graphs. I](https://doi.org/10.5486/pmd.1959.6.3-4.12)
-- [ ] ★ Erdős, Rényi (1960), [On the evolution of random graphs](https://static.renyi.hu/~p_erdos/1960-10.pdf), in progress
+- [ ] ★ Erdős, Rényi (1959), [On random graphs. I](https://doi.org/10.5486/pmd.1959.6.3-4.12), partly covered by lean4-erdos1960
+- [x] ★ Erdős, Rényi (1960), [On the evolution of random graphs](https://static.renyi.hu/~p_erdos/1960-10.pdf): [lean4-erdos1960](https://github.com/formal-network-science/lean4-erdos1960)
 - [ ] Bollobás (1984), [The evolution of random graphs](https://doi.org/10.1090/S0002-9947-1984-0756039-5)
 - [ ] Janson, Knuth, Łuczak, Pittel (1993), [The birth of the giant component](https://doi.org/10.1002/rsa.3240040303)
 - [ ] Aldous (1997), [Brownian excursions, critical random graphs and the multiplicative coalescent](https://doi.org/10.1214/aop/1024404421)

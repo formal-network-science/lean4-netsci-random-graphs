@@ -66,8 +66,11 @@ title = "On random graphs. I"
 url = "https://doi.org/10.5486/pmd.1959.6.3-4.12"
 kind = "theory"
 root = "Erdos1959"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-erdos1960", what = "the limit of the probability that the graph with (n log n)/2 + yn edges is connected, as Erdős and Rényi 1960 quotes it in its formula (6), proved by its Theorem 2c on the last isolated points (Erdos1960.equation6)" },
+]
 
 [[paper]]
 id = "erdos1960"
@@ -79,7 +82,8 @@ title = "On the evolution of random graphs"
 url = "https://static.renyi.hu/~p_erdos/1960-10.pdf"
 kind = "theory"
 root = "Erdos1960"
-status = "in-progress"
+status = "formalized"
+commit = "99c8d61f8c9c724cf836c72f01fd7961f159f7d1"
 note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 5 (1960), 17-61."
 starred = true
 

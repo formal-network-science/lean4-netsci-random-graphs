@@ -66,7 +66,7 @@ title = "On the evolution of random graphs"
 url = "https://static.renyi.hu/~p_erdos/1960-10.pdf"
 kind = "theory"
 root = "Erdos1960"
-status = "todo"
+status = "in-progress"
 note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 5 (1960), 17-61."
 starred = true
 

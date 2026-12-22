@@ -24,12 +24,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 1 | 0 | 0 | 0 | 1 |
+| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 1 | 0 | 1 | 0 | 0 |
 | [2. Degree-constrained ensembles](#2-degree-constrained-ensembles) | 3 | 0 | 0 | 0 | 3 |
 | [3. Small worlds and growth](#3-small-worlds-and-growth) | 3 | 0 | 0 | 0 | 3 |
 | [4. Graph limits](#4-graph-limits) | 1 | 0 | 0 | 0 | 1 |
 | [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 4 | 0 | 0 | 0 | 4 |
-| **All** | **12** | **0** | **0** | **0** | **12** |
+| **All** | **12** | **0** | **1** | **0** | **11** |
 
 <!-- END catalog:summary -->
 
@@ -47,7 +47,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Independent edges and phase transitions
 
-- [ ] ★ Erdős, Rényi (1960), [On the evolution of random graphs](https://static.renyi.hu/~p_erdos/1960-10.pdf)
+- [ ] ★ Erdős, Rényi (1960), [On the evolution of random graphs](https://static.renyi.hu/~p_erdos/1960-10.pdf), in progress
 
 ### 2. Degree-constrained ensembles
 

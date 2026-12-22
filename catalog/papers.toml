@@ -73,9 +73,21 @@ covered_by = [
 ]
 
 [[paper]]
-id = "erdos1960"
+id = "gilbert1959"
 family = 1
 order = 2
+authors = "Gilbert"
+year = "1959"
+title = "Random Graphs"
+url = "https://doi.org/10.1214/aoms/1177706098"
+kind = "theory"
+root = "Gilbert1959"
+status = "todo"
+
+[[paper]]
+id = "erdos1960"
+family = 1
+order = 3
 authors = "Erdős, Rényi"
 year = "1960"
 title = "On the evolution of random graphs"
@@ -90,7 +102,7 @@ starred = true
 [[paper]]
 id = "bollobas1984"
 family = 1
-order = 3
+order = 4
 authors = "Bollobás"
 year = "1984"
 title = "The evolution of random graphs"
@@ -100,9 +112,21 @@ root = "Bollobas1984"
 status = "todo"
 
 [[paper]]
+id = "luczak1990"
+family = 1
+order = 5
+authors = "Łuczak"
+year = "1990"
+title = "Component behavior near the critical point of the random graph process"
+url = "https://doi.org/10.1002/rsa.3240010305"
+kind = "theory"
+root = "Luczak1990"
+status = "todo"
+
+[[paper]]
 id = "janson1993"
 family = 1
-order = 4
+order = 6
 authors = "Janson, Knuth, Łuczak, Pittel"
 year = "1993"
 title = "The birth of the giant component"
@@ -114,7 +138,7 @@ status = "todo"
 [[paper]]
 id = "aldous1997"
 family = 1
-order = 5
+order = 7
 authors = "Aldous"
 year = "1997"
 title = "Brownian excursions, critical random graphs and the multiplicative coalescent"
@@ -126,7 +150,7 @@ status = "todo"
 [[paper]]
 id = "soderberg2002"
 family = 1
-order = 6
+order = 8
 authors = "Söderberg"
 year = "2002"
 title = "General formalism for inhomogeneous random graphs"
@@ -138,7 +162,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2007"
 family = 1
-order = 7
+order = 9
 authors = "Bollobás, Janson, Riordan"
 year = "2007"
 title = "The phase transition in inhomogeneous random graphs"
@@ -153,9 +177,34 @@ starred = true
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "mckay1991"
+id = "bender1978"
 family = 2
 order = 1
+authors = "Bender, Canfield"
+year = "1978"
+title = "The Asymptotic Number of Labeled Graphs with Given Degree Sequences"
+url = "https://doi.org/10.1016/0097-3165(78)90059-6"
+kind = "theory"
+root = "Bender1978"
+status = "todo"
+
+[[paper]]
+id = "bollobas1980"
+family = 2
+order = 2
+authors = "Bollobás"
+year = "1980"
+title = "A Probabilistic Proof of an Asymptotic Formula for the Number of Labelled Regular Graphs"
+url = "https://doi.org/10.1016/S0195-6698(80)80030-8"
+kind = "theory"
+root = "Bollobas1980"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "mckay1991"
+family = 2
+order = 3
 authors = "McKay, Wormald"
 year = "1991"
 title = "Asymptotic enumeration by degree sequence of graphs with degrees o(n^(1/2))"
@@ -168,7 +217,7 @@ starred = true
 [[paper]]
 id = "molloy1995"
 family = 2
-order = 2
+order = 4
 authors = "Molloy, Reed"
 year = "1995"
 title = "A critical point for random graphs with a given degree sequence"
@@ -181,7 +230,7 @@ starred = true
 [[paper]]
 id = "molloy1998"
 family = 2
-order = 3
+order = 5
 authors = "Molloy, Reed"
 year = "1998"
 title = "The Size of the Giant Component of a Random Graph with a Given Degree Sequence"
@@ -193,7 +242,7 @@ status = "todo"
 [[paper]]
 id = "wormald1999"
 family = 2
-order = 4
+order = 6
 authors = "Wormald"
 year = "1999"
 title = "Models of Random Regular Graphs"
@@ -205,7 +254,7 @@ status = "todo"
 [[paper]]
 id = "newman2001"
 family = 2
-order = 5
+order = 7
 authors = "Newman, Strogatz, Watts"
 year = "2001"
 title = "Random graphs with arbitrary degree distributions and their applications"
@@ -217,7 +266,7 @@ status = "todo"
 [[paper]]
 id = "chung2002"
 family = 2
-order = 6
+order = 8
 authors = "Chung, Lu"
 year = "2002"
 title = "The average distances in random graphs with given expected degrees"
@@ -229,7 +278,7 @@ status = "todo"
 [[paper]]
 id = "chung2002-components"
 family = 2
-order = 7
+order = 9
 authors = "Chung, Lu"
 year = "2002"
 title = "Connected Components in Random Graphs with Given Expected Degree Sequences"
@@ -242,7 +291,7 @@ starred = true
 [[paper]]
 id = "britton2006"
 family = 2
-order = 8
+order = 10
 authors = "Britton, Deijfen, Martin-Löf"
 year = "2006"
 title = "Generating Simple Random Graphs with Prescribed Degree Distribution"
@@ -254,7 +303,7 @@ status = "todo"
 [[paper]]
 id = "janson2009"
 family = 2
-order = 9
+order = 11
 authors = "Janson"
 year = "2009"
 title = "The probability that a random multigraph is simple"
@@ -266,7 +315,7 @@ status = "todo"
 [[paper]]
 id = "janson2009-giant"
 family = 2
-order = 10
+order = 12
 authors = "Janson, Luczak"
 year = "2009"
 title = "A new approach to the giant component problem"
@@ -278,7 +327,7 @@ status = "todo"
 [[paper]]
 id = "janson2014"
 family = 2
-order = 11
+order = 13
 authors = "Janson"
 year = "2014"
 title = "The probability that a random multigraph is simple. II"
@@ -291,7 +340,7 @@ builds_on = ["janson2009"]
 [[paper]]
 id = "squartini2015"
 family = 2
-order = 12
+order = 14
 authors = "Squartini, de Mol, den Hollander, Garlaschelli"
 year = "2015"
 title = "Breaking of Ensemble Equivalence in Networks"
@@ -303,7 +352,7 @@ status = "todo"
 [[paper]]
 id = "janson2020"
 family = 2
-order = 13
+order = 15
 authors = "Janson"
 year = "2020"
 title = "Random graphs with given vertex degrees and switchings"
@@ -596,9 +645,21 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "aiello2008"
+id = "gilbert1961"
 family = 5
 order = 1
+authors = "Gilbert"
+year = "1961"
+title = "Random Plane Networks"
+url = "https://doi.org/10.1137/0109045"
+kind = "theory"
+root = "Gilbert1961"
+status = "todo"
+
+[[paper]]
+id = "aiello2008"
+family = 5
+order = 2
 authors = "Aiello, Bonato, Cooper, Janssen, Prałat"
 year = "2008"
 title = "A Spatial Web Graph Model with Local Influence Regions"
@@ -610,7 +671,7 @@ status = "todo"
 [[paper]]
 id = "krioukov2010"
 family = 5
-order = 2
+order = 3
 authors = "Krioukov et al."
 year = "2010"
 title = "Hyperbolic geometry of complex networks"
@@ -623,7 +684,7 @@ starred = true
 [[paper]]
 id = "gugelmann2012"
 family = 5
-order = 3
+order = 4
 authors = "Gugelmann, Panagiotou, Peter"
 year = "2012"
 title = "Random Hyperbolic Graphs: Degree Sequence and Clustering"
@@ -635,7 +696,7 @@ status = "todo"
 [[paper]]
 id = "bode2015"
 family = 5
-order = 4
+order = 5
 authors = "Bode, Fountoulakis, Müller"
 year = "2015"
 title = "On the Largest Component of a Hyperbolic Model of Complex Networks"
@@ -645,9 +706,21 @@ root = "Bode2015"
 status = "todo"
 
 [[paper]]
+id = "ostroumova-prokhorenkova2017"
+family = 5
+order = 6
+authors = "Ostroumova Prokhorenkova, Prałat, Raigorodskii"
+year = "2017"
+title = "Modularity in several random graph models"
+url = "https://doi.org/10.1016/j.endm.2017.07.058"
+kind = "theory"
+root = "OstroumovaProkhorenkova2017"
+status = "todo"
+
+[[paper]]
 id = "mcdiarmid2018"
 family = 5
-order = 5
+order = 7
 authors = "McDiarmid, Skerman"
 year = "2018"
 title = "Modularity of regular and treelike graphs"
@@ -659,7 +732,7 @@ status = "todo"
 [[paper]]
 id = "mcdiarmid2020"
 family = 5
-order = 6
+order = 8
 authors = "McDiarmid, Skerman"
 year = "2020"
 title = "Modularity of Erdős-Rényi random graphs"
@@ -672,7 +745,7 @@ starred = true
 [[paper]]
 id = "kaminski2022"
 family = 5
-order = 7
+order = 9
 authors = "Kamiński, Pankratz, Prałat, Théberge"
 year = "2022"
 title = "Modularity of the ABCD random graph model with community structure"
@@ -685,7 +758,7 @@ builds_on = ["abcd"]
 [[paper]]
 id = "chellig2022"
 family = 5
-order = 8
+order = 10
 authors = "Chellig, Fountoulakis, Skerman"
 year = "2022"
 title = "The modularity of random graphs on the hyperbolic plane"
@@ -697,7 +770,7 @@ status = "todo"
 [[paper]]
 id = "balogh2023"
 family = 5
-order = 9
+order = 11
 authors = "Balogh, Kovács, Palla"
 year = "2023"
 title = "Maximally modular structure of growing hyperbolic networks"
@@ -709,7 +782,7 @@ status = "todo"
 [[paper]]
 id = "barrett2025"
 family = 5
-order = 10
+order = 12
 authors = "Barrett, Kamiński, Prałat, Théberge"
 year = "2025"
 title = "Self-similarity of communities of the ABCD model"

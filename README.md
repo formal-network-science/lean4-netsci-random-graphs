@@ -24,12 +24,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 7 | 1 | 0 | 1 | 5 |
-| [2. Degree-constrained ensembles](#2-degree-constrained-ensembles) | 13 | 0 | 0 | 0 | 13 |
+| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 9 | 1 | 0 | 1 | 7 |
+| [2. Degree-constrained ensembles](#2-degree-constrained-ensembles) | 15 | 0 | 0 | 0 | 15 |
 | [3. Small worlds and growth](#3-small-worlds-and-growth) | 13 | 0 | 0 | 0 | 13 |
 | [4. Graph limits](#4-graph-limits) | 9 | 0 | 0 | 0 | 9 |
-| [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **52** | **1** | **0** | **1** | **50** |
+| [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 12 | 0 | 0 | 0 | 12 |
+| **All** | **58** | **1** | **0** | **1** | **56** |
 
 <!-- END catalog:summary -->
 
@@ -48,8 +48,10 @@ The starred papers (★) are a shorter route through the field.
 ### 1. Independent edges and phase transitions
 
 - [ ] ★ Erdős, Rényi (1959), [On random graphs. I](https://doi.org/10.5486/pmd.1959.6.3-4.12), partly covered by lean4-erdos1960
+- [ ] Gilbert (1959), [Random Graphs](https://doi.org/10.1214/aoms/1177706098)
 - [x] ★ Erdős, Rényi (1960), [On the evolution of random graphs](https://static.renyi.hu/~p_erdos/1960-10.pdf): [lean4-erdos1960](https://github.com/formal-network-science/lean4-erdos1960)
 - [ ] Bollobás (1984), [The evolution of random graphs](https://doi.org/10.1090/S0002-9947-1984-0756039-5)
+- [ ] Łuczak (1990), [Component behavior near the critical point of the random graph process](https://doi.org/10.1002/rsa.3240010305)
 - [ ] Janson, Knuth, Łuczak, Pittel (1993), [The birth of the giant component](https://doi.org/10.1002/rsa.3240040303)
 - [ ] Aldous (1997), [Brownian excursions, critical random graphs and the multiplicative coalescent](https://doi.org/10.1214/aop/1024404421)
 - [ ] Söderberg (2002), [General formalism for inhomogeneous random graphs](https://doi.org/10.1103/PhysRevE.66.066121)
@@ -57,6 +59,8 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Degree-constrained ensembles
 
+- [ ] Bender, Canfield (1978), [The Asymptotic Number of Labeled Graphs with Given Degree Sequences](https://doi.org/10.1016/0097-3165(78)90059-6)
+- [ ] ★ Bollobás (1980), [A Probabilistic Proof of an Asymptotic Formula for the Number of Labelled Regular Graphs](https://doi.org/10.1016/S0195-6698(80)80030-8)
 - [ ] ★ McKay, Wormald (1991), [Asymptotic enumeration by degree sequence of graphs with degrees o(n^(1/2))](https://doi.org/10.1007/BF01275671)
 - [ ] ★ Molloy, Reed (1995), [A critical point for random graphs with a given degree sequence](https://doi.org/10.1002/rsa.3240060204)
 - [ ] Molloy, Reed (1998), [The Size of the Giant Component of a Random Graph with a Given Degree Sequence](https://doi.org/10.1017/S0963548398003526)
@@ -101,10 +105,12 @@ The starred papers (★) are a shorter route through the field.
 
 ### 5. Geometry and planted structure
 
+- [ ] Gilbert (1961), [Random Plane Networks](https://doi.org/10.1137/0109045)
 - [ ] Aiello, Bonato, Cooper, Janssen, Prałat (2008), [A Spatial Web Graph Model with Local Influence Regions](https://doi.org/10.1080/15427951.2008.10129305)
 - [ ] ★ Krioukov et al. (2010), [Hyperbolic geometry of complex networks](https://doi.org/10.1103/PhysRevE.82.036106)
 - [ ] Gugelmann, Panagiotou, Peter (2012), [Random Hyperbolic Graphs: Degree Sequence and Clustering](https://doi.org/10.1007/978-3-642-31585-5_51)
 - [ ] Bode, Fountoulakis, Müller (2015), [On the Largest Component of a Hyperbolic Model of Complex Networks](https://doi.org/10.37236/4958)
+- [ ] Ostroumova Prokhorenkova, Prałat, Raigorodskii (2017), [Modularity in several random graph models](https://doi.org/10.1016/j.endm.2017.07.058)
 - [ ] McDiarmid, Skerman (2018), [Modularity of regular and treelike graphs](https://doi.org/10.1093/comnet/cnx046)
 - [ ] ★ McDiarmid, Skerman (2020), [Modularity of Erdős-Rényi random graphs](https://doi.org/10.1002/rsa.20910)
 - [ ] Kamiński, Pankratz, Prałat, Théberge (2022), [Modularity of the ABCD random graph model with community structure](https://doi.org/10.1093/comnet/cnac050)

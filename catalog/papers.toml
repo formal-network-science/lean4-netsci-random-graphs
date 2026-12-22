@@ -57,9 +57,22 @@ title = "Geometry and planted structure"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "erdos1960"
+id = "erdos1959"
 family = 1
 order = 1
+authors = "Erdős, Rényi"
+year = "1959"
+title = "On random graphs. I"
+url = "https://doi.org/10.5486/pmd.1959.6.3-4.12"
+kind = "theory"
+root = "Erdos1959"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "erdos1960"
+family = 1
+order = 2
 authors = "Erdős, Rényi"
 year = "1960"
 title = "On the evolution of random graphs"
@@ -70,14 +83,88 @@ status = "in-progress"
 note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 5 (1960), 17-61."
 starred = true
 
+[[paper]]
+id = "bollobas1984"
+family = 1
+order = 3
+authors = "Bollobás"
+year = "1984"
+title = "The evolution of random graphs"
+url = "https://doi.org/10.1090/S0002-9947-1984-0756039-5"
+kind = "theory"
+root = "Bollobas1984"
+status = "todo"
+
+[[paper]]
+id = "janson1993"
+family = 1
+order = 4
+authors = "Janson, Knuth, Łuczak, Pittel"
+year = "1993"
+title = "The birth of the giant component"
+url = "https://doi.org/10.1002/rsa.3240040303"
+kind = "theory"
+root = "Janson1993"
+status = "todo"
+
+[[paper]]
+id = "aldous1997"
+family = 1
+order = 5
+authors = "Aldous"
+year = "1997"
+title = "Brownian excursions, critical random graphs and the multiplicative coalescent"
+url = "https://doi.org/10.1214/aop/1024404421"
+kind = "theory"
+root = "Aldous1997"
+status = "todo"
+
+[[paper]]
+id = "soderberg2002"
+family = 1
+order = 6
+authors = "Söderberg"
+year = "2002"
+title = "General formalism for inhomogeneous random graphs"
+url = "https://doi.org/10.1103/PhysRevE.66.066121"
+kind = "theory"
+root = "Soderberg2002"
+status = "todo"
+
+[[paper]]
+id = "bollobas2007"
+family = 1
+order = 7
+authors = "Bollobás, Janson, Riordan"
+year = "2007"
+title = "The phase transition in inhomogeneous random graphs"
+url = "https://doi.org/10.1002/rsa.20168"
+kind = "theory"
+root = "Bollobas2007"
+status = "todo"
+starred = true
+
 # ---------------------------------------------------------------------------------------------
 # 2. Degree-constrained ensembles
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "molloy1995"
+id = "mckay1991"
 family = 2
 order = 1
+authors = "McKay, Wormald"
+year = "1991"
+title = "Asymptotic enumeration by degree sequence of graphs with degrees o(n^(1/2))"
+url = "https://doi.org/10.1007/BF01275671"
+kind = "theory"
+root = "Mckay1991"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "molloy1995"
+family = 2
+order = 2
 authors = "Molloy, Reed"
 year = "1995"
 title = "A critical point for random graphs with a given degree sequence"
@@ -88,9 +175,45 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "molloy1998"
+family = 2
+order = 3
+authors = "Molloy, Reed"
+year = "1998"
+title = "The Size of the Giant Component of a Random Graph with a Given Degree Sequence"
+url = "https://doi.org/10.1017/S0963548398003526"
+kind = "theory"
+root = "Molloy1998"
+status = "todo"
+
+[[paper]]
+id = "wormald1999"
+family = 2
+order = 4
+authors = "Wormald"
+year = "1999"
+title = "Models of Random Regular Graphs"
+url = "https://doi.org/10.1017/cbo9780511721335.010"
+kind = "survey"
+root = "Wormald1999"
+status = "todo"
+
+[[paper]]
+id = "newman2001"
+family = 2
+order = 5
+authors = "Newman, Strogatz, Watts"
+year = "2001"
+title = "Random graphs with arbitrary degree distributions and their applications"
+url = "https://doi.org/10.1103/PhysRevE.64.026118"
+kind = "theory"
+root = "Newman2001"
+status = "todo"
+
+[[paper]]
 id = "chung2002"
 family = 2
-order = 2
+order = 6
 authors = "Chung, Lu"
 year = "2002"
 title = "The average distances in random graphs with given expected degrees"
@@ -100,9 +223,34 @@ root = "Chung2002"
 status = "todo"
 
 [[paper]]
+id = "chung2002-components"
+family = 2
+order = 7
+authors = "Chung, Lu"
+year = "2002"
+title = "Connected Components in Random Graphs with Given Expected Degree Sequences"
+url = "https://doi.org/10.1007/pl00012580"
+kind = "theory"
+root = "Chung2002Components"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "britton2006"
+family = 2
+order = 8
+authors = "Britton, Deijfen, Martin-Löf"
+year = "2006"
+title = "Generating Simple Random Graphs with Prescribed Degree Distribution"
+url = "https://doi.org/10.1007/s10955-006-9168-x"
+kind = "theory"
+root = "Britton2006"
+status = "todo"
+
+[[paper]]
 id = "janson2009"
 family = 2
-order = 3
+order = 9
 authors = "Janson"
 year = "2009"
 title = "The probability that a random multigraph is simple"
@@ -111,14 +259,87 @@ kind = "theory"
 root = "Janson2009"
 status = "todo"
 
+[[paper]]
+id = "janson2009-giant"
+family = 2
+order = 10
+authors = "Janson, Luczak"
+year = "2009"
+title = "A new approach to the giant component problem"
+url = "https://doi.org/10.1002/rsa.20231"
+kind = "theory"
+root = "Janson2009Giant"
+status = "todo"
+
+[[paper]]
+id = "janson2014"
+family = 2
+order = 11
+authors = "Janson"
+year = "2014"
+title = "The probability that a random multigraph is simple. II"
+url = "https://doi.org/10.1239/jap/1417528471"
+kind = "theory"
+root = "Janson2014"
+status = "todo"
+builds_on = ["janson2009"]
+
+[[paper]]
+id = "squartini2015"
+family = 2
+order = 12
+authors = "Squartini, de Mol, den Hollander, Garlaschelli"
+year = "2015"
+title = "Breaking of Ensemble Equivalence in Networks"
+url = "https://doi.org/10.1103/PhysRevLett.115.268701"
+kind = "theory"
+root = "Squartini2015"
+status = "todo"
+
+[[paper]]
+id = "janson2020"
+family = 2
+order = 13
+authors = "Janson"
+year = "2020"
+title = "Random graphs with given vertex degrees and switchings"
+url = "https://doi.org/10.1002/rsa.20911"
+kind = "theory"
+root = "Janson2020"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 3. Small worlds and growth
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "watts1998"
+id = "price1965"
 family = 3
 order = 1
+authors = "Price"
+year = "1965"
+title = "Networks of Scientific Papers"
+url = "https://doi.org/10.1126/science.149.3683.510"
+kind = "empirical"
+root = "Price1965"
+status = "todo"
+
+[[paper]]
+id = "price1976"
+family = 3
+order = 2
+authors = "Price"
+year = "1976"
+title = "A general theory of bibliometric and other cumulative advantage processes"
+url = "https://doi.org/10.1002/asi.4630270505"
+kind = "theory"
+root = "Price1976"
+status = "todo"
+
+[[paper]]
+id = "watts1998"
+family = 3
+order = 3
 authors = "Watts, Strogatz"
 year = "1998"
 title = "Collective dynamics of ‘small-world’ networks"
@@ -126,11 +347,12 @@ url = "https://doi.org/10.1038/30918"
 kind = "theory+empirical"
 root = "Watts1998"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "barabasi1999"
 family = 3
-order = 2
+order = 4
 authors = "Barabási, Albert"
 year = "1999"
 title = "Emergence of scaling in random networks"
@@ -141,9 +363,57 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "dorogovtsev2000"
+family = 3
+order = 5
+authors = "Dorogovtsev, Mendes, Samukhin"
+year = "2000"
+title = "Structure of Growing Networks with Preferential Linking"
+url = "https://doi.org/10.1103/PhysRevLett.85.4633"
+kind = "theory"
+root = "Dorogovtsev2000"
+status = "todo"
+
+[[paper]]
+id = "kleinberg2000"
+family = 3
+order = 6
+authors = "Kleinberg"
+year = "2000"
+title = "The small-world phenomenon: an algorithmic perspective"
+url = "https://doi.org/10.1145/335305.335325"
+kind = "theory+algorithm"
+root = "Kleinberg2000"
+status = "todo"
+
+[[paper]]
+id = "krapivsky2000"
+family = 3
+order = 7
+authors = "Krapivsky, Redner, Leyvraz"
+year = "2000"
+title = "Connectivity of Growing Random Networks"
+url = "https://doi.org/10.1103/PhysRevLett.85.4629"
+kind = "theory"
+root = "Krapivsky2000"
+status = "todo"
+
+[[paper]]
+id = "kumar2000"
+family = 3
+order = 8
+authors = "Kumar et al."
+year = "2000"
+title = "Stochastic models for the Web graph"
+url = "https://doi.org/10.1109/SFCS.2000.892065"
+kind = "theory"
+root = "Kumar2000"
+status = "todo"
+
+[[paper]]
 id = "bollobas2001"
 family = 3
-order = 3
+order = 9
 authors = "Bollobás, Riordan, Spencer, Tusnády"
 year = "2001"
 title = "The degree sequence of a scale-free random graph process"
@@ -151,16 +421,89 @@ url = "https://doi.org/10.1002/rsa.1009"
 kind = "theory"
 root = "Bollobas2001"
 status = "todo"
+starred = true
 builds_on = ["barabasi1999"]
+
+[[paper]]
+id = "albert2002"
+family = 3
+order = 10
+authors = "Albert, Barabási"
+year = "2002"
+title = "Statistical mechanics of complex networks"
+url = "https://doi.org/10.1103/RevModPhys.74.47"
+kind = "survey"
+root = "Albert2002"
+status = "todo"
+
+[[paper]]
+id = "newman2003"
+family = 3
+order = 11
+authors = "Newman"
+year = "2003"
+title = "The Structure and Function of Complex Networks"
+url = "https://doi.org/10.1137/S003614450342480"
+kind = "survey"
+root = "Newman2003"
+status = "todo"
+
+[[paper]]
+id = "boguna2004"
+family = 3
+order = 12
+authors = "Boguñá, Pastor-Satorras, Vespignani"
+year = "2004"
+title = "Cut-offs and finite size effects in scale-free networks"
+url = "https://doi.org/10.1140/epjb/e2004-00038-8"
+kind = "theory"
+root = "Boguna2004"
+status = "todo"
+
+[[paper]]
+id = "bollobas2004"
+family = 3
+order = 13
+authors = "Bollobás, Riordan"
+year = "2004"
+title = "The Diameter of a Scale-Free Random Graph"
+url = "https://doi.org/10.1007/s00493-004-0002-2"
+kind = "theory"
+root = "Bollobas2004"
+status = "todo"
 
 # ---------------------------------------------------------------------------------------------
 # 4. Graph limits
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "lovasz2006"
+id = "frieze1999"
 family = 4
 order = 1
+authors = "Frieze, Kannan"
+year = "1999"
+title = "Quick Approximation to Matrices and Applications"
+url = "https://doi.org/10.1007/s004930050052"
+kind = "theory+algorithm"
+root = "Frieze1999"
+status = "todo"
+
+[[paper]]
+id = "benjamini2001"
+family = 4
+order = 2
+authors = "Benjamini, Schramm"
+year = "2001"
+title = "Recurrence of Distributional Limits of Finite Planar Graphs"
+url = "https://doi.org/10.1214/ejp.v6-96"
+kind = "theory"
+root = "Benjamini2001"
+status = "todo"
+
+[[paper]]
+id = "lovasz2006"
+family = 4
+order = 3
 authors = "Lovász, Szegedy"
 year = "2006"
 title = "Limits of dense graph sequences"
@@ -170,14 +513,100 @@ root = "Lovasz2006"
 status = "todo"
 starred = true
 
+[[paper]]
+id = "lovasz2007"
+family = 4
+order = 4
+authors = "Lovász, Szegedy"
+year = "2007"
+title = "Szemerédi’s Lemma for the Analyst"
+url = "https://doi.org/10.1007/s00039-007-0599-6"
+kind = "theory"
+root = "Lovasz2007"
+status = "todo"
+
+[[paper]]
+id = "borgs2008"
+family = 4
+order = 5
+authors = "Borgs, Chayes, Lovász, Sós, Vesztergombi"
+year = "2008"
+title = "Convergent sequences of dense graphs I: Subgraph frequencies, metric properties and testing"
+url = "https://doi.org/10.1016/j.aim.2008.07.008"
+kind = "theory"
+root = "Borgs2008"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "diaconis2008"
+family = 4
+order = 6
+authors = "Diaconis, Janson"
+year = "2008"
+title = "Graph limits and exchangeable random graphs"
+url = "https://arxiv.org/abs/0712.2749"
+kind = "theory"
+root = "Diaconis2008"
+status = "todo"
+note = "Rendiconti di Matematica e delle sue Applicazioni, Serie VII, 28 (2008), 33-61."
+
+[[paper]]
+id = "chatterjee2011"
+family = 4
+order = 7
+authors = "Chatterjee, Varadhan"
+year = "2011"
+title = "The large deviation principle for the Erdős-Rényi random graph"
+url = "https://doi.org/10.1016/j.ejc.2011.03.014"
+kind = "theory"
+root = "Chatterjee2011"
+status = "todo"
+
+[[paper]]
+id = "borgs2012"
+family = 4
+order = 8
+authors = "Borgs, Chayes, Lovász, Sós, Vesztergombi"
+year = "2012"
+title = "Convergent sequences of dense graphs II. Multiway cuts and statistical physics"
+url = "https://doi.org/10.4007/annals.2012.176.1.2"
+kind = "theory"
+root = "Borgs2012"
+status = "todo"
+
+[[paper]]
+id = "borgs2019"
+family = 4
+order = 9
+authors = "Borgs, Chayes, Cohn, Zhao"
+year = "2019"
+title = "An Lp theory of sparse graph convergence I: Limits, sparse random graph models, and power law distributions"
+url = "https://doi.org/10.1090/tran/7543"
+kind = "theory"
+root = "Borgs2019"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 5. Geometry and planted structure
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "krioukov2010"
+id = "aiello2008"
 family = 5
 order = 1
+authors = "Aiello, Bonato, Cooper, Janssen, Prałat"
+year = "2008"
+title = "A Spatial Web Graph Model with Local Influence Regions"
+url = "https://doi.org/10.1080/15427951.2008.10129305"
+kind = "theory"
+root = "Aiello2008"
+status = "todo"
+
+[[paper]]
+id = "krioukov2010"
+family = 5
+order = 2
 authors = "Krioukov et al."
 year = "2010"
 title = "Hyperbolic geometry of complex networks"
@@ -185,11 +614,61 @@ url = "https://doi.org/10.1103/PhysRevE.82.036106"
 kind = "theory"
 root = "Krioukov2010"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "gugelmann2012"
+family = 5
+order = 3
+authors = "Gugelmann, Panagiotou, Peter"
+year = "2012"
+title = "Random Hyperbolic Graphs: Degree Sequence and Clustering"
+url = "https://doi.org/10.1007/978-3-642-31585-5_51"
+kind = "theory"
+root = "Gugelmann2012"
+status = "todo"
+
+[[paper]]
+id = "bode2015"
+family = 5
+order = 4
+authors = "Bode, Fountoulakis, Müller"
+year = "2015"
+title = "On the Largest Component of a Hyperbolic Model of Complex Networks"
+url = "https://doi.org/10.37236/4958"
+kind = "theory"
+root = "Bode2015"
+status = "todo"
+
+[[paper]]
+id = "mcdiarmid2018"
+family = 5
+order = 5
+authors = "McDiarmid, Skerman"
+year = "2018"
+title = "Modularity of regular and treelike graphs"
+url = "https://doi.org/10.1093/comnet/cnx046"
+kind = "theory"
+root = "Mcdiarmid2018"
+status = "todo"
+
+[[paper]]
+id = "mcdiarmid2020"
+family = 5
+order = 6
+authors = "McDiarmid, Skerman"
+year = "2020"
+title = "Modularity of Erdős-Rényi random graphs"
+url = "https://doi.org/10.1002/rsa.20910"
+kind = "theory"
+root = "Mcdiarmid2020"
+status = "todo"
+starred = true
 
 [[paper]]
 id = "kaminski2022"
 family = 5
-order = 2
+order = 7
 authors = "Kamiński, Pankratz, Prałat, Théberge"
 year = "2022"
 title = "Modularity of the ABCD random graph model with community structure"
@@ -200,9 +679,21 @@ status = "todo"
 builds_on = ["abcd"]
 
 [[paper]]
+id = "chellig2022"
+family = 5
+order = 8
+authors = "Chellig, Fountoulakis, Skerman"
+year = "2022"
+title = "The modularity of random graphs on the hyperbolic plane"
+url = "https://doi.org/10.1093/comnet/cnab051"
+kind = "theory"
+root = "Chellig2022"
+status = "todo"
+
+[[paper]]
 id = "balogh2023"
 family = 5
-order = 3
+order = 9
 authors = "Balogh, Kovács, Palla"
 year = "2023"
 title = "Maximally modular structure of growing hyperbolic networks"
@@ -214,7 +705,7 @@ status = "todo"
 [[paper]]
 id = "barrett2025"
 family = 5
-order = 4
+order = 10
 authors = "Barrett, Kamiński, Prałat, Théberge"
 year = "2025"
 title = "Self-similarity of communities of the ABCD model"

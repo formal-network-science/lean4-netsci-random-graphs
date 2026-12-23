@@ -366,21 +366,9 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "price1965"
-family = 3
-order = 1
-authors = "Price"
-year = "1965"
-title = "Networks of Scientific Papers"
-url = "https://doi.org/10.1126/science.149.3683.510"
-kind = "empirical"
-root = "Price1965"
-status = "todo"
-
-[[paper]]
 id = "price1976"
 family = 3
-order = 2
+order = 1
 authors = "Price"
 year = "1976"
 title = "A general theory of bibliometric and other cumulative advantage processes"
@@ -392,7 +380,7 @@ status = "todo"
 [[paper]]
 id = "watts1998"
 family = 3
-order = 3
+order = 2
 authors = "Watts, Strogatz"
 year = "1998"
 title = "Collective dynamics of ‘small-world’ networks"
@@ -405,7 +393,7 @@ starred = true
 [[paper]]
 id = "barabasi1999"
 family = 3
-order = 4
+order = 3
 authors = "Barabási, Albert"
 year = "1999"
 title = "Emergence of scaling in random networks"
@@ -418,7 +406,7 @@ starred = true
 [[paper]]
 id = "dorogovtsev2000"
 family = 3
-order = 5
+order = 4
 authors = "Dorogovtsev, Mendes, Samukhin"
 year = "2000"
 title = "Structure of Growing Networks with Preferential Linking"
@@ -430,7 +418,7 @@ status = "todo"
 [[paper]]
 id = "kleinberg2000"
 family = 3
-order = 6
+order = 5
 authors = "Kleinberg"
 year = "2000"
 title = "The small-world phenomenon: an algorithmic perspective"
@@ -442,7 +430,7 @@ status = "todo"
 [[paper]]
 id = "krapivsky2000"
 family = 3
-order = 7
+order = 6
 authors = "Krapivsky, Redner, Leyvraz"
 year = "2000"
 title = "Connectivity of Growing Random Networks"
@@ -454,7 +442,7 @@ status = "todo"
 [[paper]]
 id = "kumar2000"
 family = 3
-order = 8
+order = 7
 authors = "Kumar et al."
 year = "2000"
 title = "Stochastic models for the Web graph"
@@ -466,7 +454,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2001"
 family = 3
-order = 9
+order = 8
 authors = "Bollobás, Riordan, Spencer, Tusnády"
 year = "2001"
 title = "The degree sequence of a scale-free random graph process"
@@ -480,7 +468,7 @@ builds_on = ["barabasi1999"]
 [[paper]]
 id = "albert2002"
 family = 3
-order = 10
+order = 9
 authors = "Albert, Barabási"
 year = "2002"
 title = "Statistical mechanics of complex networks"
@@ -492,7 +480,7 @@ status = "todo"
 [[paper]]
 id = "newman2003"
 family = 3
-order = 11
+order = 10
 authors = "Newman"
 year = "2003"
 title = "The Structure and Function of Complex Networks"
@@ -504,7 +492,7 @@ status = "todo"
 [[paper]]
 id = "boguna2004"
 family = 3
-order = 12
+order = 11
 authors = "Boguñá, Pastor-Satorras, Vespignani"
 year = "2004"
 title = "Cut-offs and finite size effects in scale-free networks"
@@ -516,7 +504,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2004"
 family = 3
-order = 13
+order = 12
 authors = "Bollobás, Riordan"
 year = "2004"
 title = "The Diameter of a Scale-Free Random Graph"

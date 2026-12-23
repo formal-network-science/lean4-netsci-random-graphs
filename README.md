@@ -26,10 +26,10 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 9 | 1 | 0 | 1 | 7 |
 | [2. Degree-constrained ensembles](#2-degree-constrained-ensembles) | 15 | 0 | 0 | 0 | 15 |
-| [3. Small worlds and growth](#3-small-worlds-and-growth) | 13 | 0 | 0 | 0 | 13 |
+| [3. Small worlds and growth](#3-small-worlds-and-growth) | 12 | 0 | 0 | 0 | 12 |
 | [4. Graph limits](#4-graph-limits) | 9 | 0 | 0 | 0 | 9 |
 | [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 12 | 0 | 0 | 0 | 12 |
-| **All** | **58** | **1** | **0** | **1** | **56** |
+| **All** | **57** | **1** | **0** | **1** | **55** |
 
 <!-- END catalog:summary -->
 
@@ -77,7 +77,6 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Small worlds and growth
 
-- [ ] Price (1965), [Networks of Scientific Papers](https://doi.org/10.1126/science.149.3683.510)
 - [ ] Price (1976), [A general theory of bibliometric and other cumulative advantage processes](https://doi.org/10.1002/asi.4630270505)
 - [ ] ★ Watts, Strogatz (1998), [Collective dynamics of ‘small-world’ networks](https://doi.org/10.1038/30918)
 - [ ] ★ Barabási, Albert (1999), [Emergence of scaling in random networks](https://doi.org/10.1126/science.286.5439.509)

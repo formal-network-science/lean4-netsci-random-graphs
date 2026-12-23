@@ -146,9 +146,21 @@ root = "Pavlov1979"
 status = "todo"
 
 [[paper]]
-id = "bollobas1984"
+id = "angluin1979"
 family = 1
 order = 7
+authors = "Angluin, Valiant"
+year = "1979"
+title = "Fast probabilistic algorithms for Hamiltonian circuits and matchings"
+url = "https://doi.org/10.1016/0022-0000(79)90045-x"
+kind = "theory+algorithm"
+root = "Angluin1979"
+status = "todo"
+
+[[paper]]
+id = "bollobas1984"
+family = 1
+order = 8
 authors = "Bollobás"
 year = "1984"
 title = "The evolution of random graphs"
@@ -160,7 +172,7 @@ status = "todo"
 [[paper]]
 id = "stepanov1988"
 family = 1
-order = 8
+order = 9
 authors = "Stepanov"
 year = "1988"
 title = "On some features of the structure of a random graph near a critical point"
@@ -172,7 +184,7 @@ status = "todo"
 [[paper]]
 id = "luczak1990"
 family = 1
-order = 9
+order = 10
 authors = "Łuczak"
 year = "1990"
 title = "Component behavior near the critical point of the random graph process"
@@ -184,7 +196,7 @@ status = "todo"
 [[paper]]
 id = "luczak1991"
 family = 1
-order = 10
+order = 11
 authors = "Łuczak"
 year = "1991"
 title = "Cycles in a random graph near the critical point"
@@ -194,9 +206,21 @@ root = "Luczak1991"
 status = "todo"
 
 [[paper]]
+id = "chvatal1991"
+family = 1
+order = 12
+authors = "Chvátal"
+year = "1991"
+title = "Almost all graphs with 1.44n edges are 3-colorable"
+url = "https://doi.org/10.1002/rsa.3240020103"
+kind = "theory"
+root = "Chvatal1991"
+status = "todo"
+
+[[paper]]
 id = "janson1993"
 family = 1
-order = 11
+order = 13
 authors = "Janson, Knuth, Łuczak, Pittel"
 year = "1993"
 title = "The birth of the giant component"
@@ -206,9 +230,33 @@ root = "Janson1993"
 status = "todo"
 
 [[paper]]
+id = "luczak1994"
+family = 1
+order = 14
+authors = "Łuczak, Pittel, Wierman"
+year = "1994"
+title = "The structure of a random graph at the point of the phase transition"
+url = "https://doi.org/10.1090/s0002-9947-1994-1138950-5"
+kind = "theory"
+root = "Luczak1994"
+status = "todo"
+
+[[paper]]
+id = "kim1995"
+family = 1
+order = 15
+authors = "Kim"
+year = "1995"
+title = "On Brooks' theorem for sparse graphs"
+url = "https://doi.org/10.1017/s0963548300001528"
+kind = "theory"
+root = "Kim1995"
+status = "todo"
+
+[[paper]]
 id = "pittel1996"
 family = 1
-order = 12
+order = 16
 authors = "Pittel, Spencer, Wormald"
 year = "1996"
 title = "Sudden Emergence of a Giant k-Core in a Random Graph"
@@ -220,7 +268,7 @@ status = "todo"
 [[paper]]
 id = "aldous1997"
 family = 1
-order = 13
+order = 17
 authors = "Aldous"
 year = "1997"
 title = "Brownian excursions, critical random graphs and the multiplicative coalescent"
@@ -232,7 +280,7 @@ status = "todo"
 [[paper]]
 id = "soderberg2002"
 family = 1
-order = 14
+order = 18
 authors = "Söderberg"
 year = "2002"
 title = "General formalism for inhomogeneous random graphs"
@@ -244,7 +292,7 @@ status = "todo"
 [[paper]]
 id = "achlioptas2005"
 family = 1
-order = 15
+order = 19
 authors = "Achlioptas, Naor"
 year = "2005"
 title = "The two possible values of the chromatic number of a random graph"
@@ -256,7 +304,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2007"
 family = 1
-order = 16
+order = 20
 authors = "Bollobás, Janson, Riordan"
 year = "2007"
 title = "The phase transition in inhomogeneous random graphs"
@@ -269,13 +317,25 @@ starred = true
 [[paper]]
 id = "janson2008"
 family = 1
-order = 17
+order = 21
 authors = "Janson, Luczak"
 year = "2008"
 title = "Susceptibility in subcritical random graphs"
 url = "https://doi.org/10.1063/1.2982848"
 kind = "theory"
 root = "Janson2008"
+status = "todo"
+
+[[paper]]
+id = "mcdiarmid2008"
+family = 1
+order = 22
+authors = "McDiarmid, Reed"
+year = "2008"
+title = "On the maximum degree of a random planar graph"
+url = "https://doi.org/10.1017/s0963548308009097"
+kind = "theory"
+root = "Mcdiarmid2008"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -308,9 +368,21 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "mckay1984"
+id = "wormald1981"
 family = 2
 order = 3
+authors = "Wormald"
+year = "1981"
+title = "The asymptotic connectivity of labelled regular graphs"
+url = "https://doi.org/10.1016/s0095-8956(81)80021-4"
+kind = "theory"
+root = "Wormald1981"
+status = "todo"
+
+[[paper]]
+id = "mckay1984"
+family = 2
+order = 4
 authors = "McKay, Wormald"
 year = "1984"
 title = "Automorphisms of random graphs with specified vertices"
@@ -322,7 +394,7 @@ status = "todo"
 [[paper]]
 id = "mckay1985"
 family = 2
-order = 4
+order = 5
 authors = "McKay"
 year = "1985"
 title = "Asymptotics for Symmetric 0-1 Matrices with Prescribed Row Sums"
@@ -335,7 +407,7 @@ note = "Ars Combinatoria 19A (1985), 15-25."
 [[paper]]
 id = "bollobas1986"
 family = 2
-order = 5
+order = 6
 authors = "Bollobás, McKay"
 year = "1986"
 title = "The number of matchings in random regular graphs and bipartite graphs"
@@ -347,7 +419,7 @@ status = "todo"
 [[paper]]
 id = "mckay1990-enumeration"
 family = 2
-order = 6
+order = 7
 authors = "McKay, Wormald"
 year = "1990"
 title = "Asymptotic Enumeration by Degree Sequence of Graphs of High Degree"
@@ -357,9 +429,21 @@ root = "Mckay1990Enumeration"
 status = "todo"
 
 [[paper]]
+id = "mcdiarmid1990"
+family = 2
+order = 8
+authors = "McDiarmid, Reed"
+year = "1990"
+title = "Linear arboricity of random regular graphs"
+url = "https://doi.org/10.1002/rsa.3240010405"
+kind = "theory"
+root = "Mcdiarmid1990"
+status = "todo"
+
+[[paper]]
 id = "mckay1991"
 family = 2
-order = 7
+order = 9
 authors = "McKay, Wormald"
 year = "1991"
 title = "Asymptotic enumeration by degree sequence of graphs with degrees o(n^(1/2))"
@@ -370,9 +454,21 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "cooper1994"
+family = 2
+order = 10
+authors = "Cooper, Frieze, Molloy"
+year = "1994"
+title = "Hamilton cycles in random regular digraphs"
+url = "https://doi.org/10.1017/s096354830000095x"
+kind = "theory"
+root = "Cooper1994"
+status = "todo"
+
+[[paper]]
 id = "molloy1995"
 family = 2
-order = 8
+order = 11
 authors = "Molloy, Reed"
 year = "1995"
 title = "A critical point for random graphs with a given degree sequence"
@@ -385,7 +481,7 @@ starred = true
 [[paper]]
 id = "frieze1996-generating"
 family = 2
-order = 9
+order = 12
 authors = "Frieze, Jerrum, Molloy, Robinson, Wormald"
 year = "1996"
 title = "Generating and counting Hamilton cycles in random regular graphs"
@@ -395,9 +491,21 @@ root = "Frieze1996Generating"
 status = "todo"
 
 [[paper]]
+id = "robalewska1996"
+family = 2
+order = 13
+authors = "Robalewska"
+year = "1996"
+title = "2-factors in random regular graphs"
+url = "https://doi.org/10.1002/(sici)1097-0118(199611)23:3<215::aid-jgt1>3.0.co;2-v"
+kind = "theory"
+root = "Robalewska1996"
+status = "todo"
+
+[[paper]]
 id = "molloy1997"
 family = 2
-order = 10
+order = 14
 authors = "Molloy, Robalewska, Robinson, Wormald"
 year = "1997"
 title = "1-factorizations of random regular graphs"
@@ -409,7 +517,7 @@ status = "todo"
 [[paper]]
 id = "molloy1998"
 family = 2
-order = 11
+order = 15
 authors = "Molloy, Reed"
 year = "1998"
 title = "The Size of the Giant Component of a Random Graph with a Given Degree Sequence"
@@ -421,7 +529,7 @@ status = "todo"
 [[paper]]
 id = "wormald1999"
 family = 2
-order = 12
+order = 16
 authors = "Wormald"
 year = "1999"
 title = "Models of Random Regular Graphs"
@@ -433,7 +541,7 @@ status = "todo"
 [[paper]]
 id = "newman2001"
 family = 2
-order = 13
+order = 17
 authors = "Newman, Strogatz, Watts"
 year = "2001"
 title = "Random graphs with arbitrary degree distributions and their applications"
@@ -445,7 +553,7 @@ status = "todo"
 [[paper]]
 id = "aiello2001"
 family = 2
-order = 14
+order = 18
 authors = "Aiello, Chung, Lu"
 year = "2001"
 title = "A Random Graph Model for Power Law Graphs"
@@ -457,7 +565,7 @@ status = "todo"
 [[paper]]
 id = "kim2001"
 family = 2
-order = 15
+order = 19
 authors = "Kim, Wormald"
 year = "2001"
 title = "Random Matchings Which Induce Hamilton Cycles and Hamiltonian Decompositions of Random Regular Graphs"
@@ -469,7 +577,7 @@ status = "todo"
 [[paper]]
 id = "chung2002"
 family = 2
-order = 16
+order = 20
 authors = "Chung, Lu"
 year = "2002"
 title = "The average distances in random graphs with given expected degrees"
@@ -481,7 +589,7 @@ status = "todo"
 [[paper]]
 id = "chung2002-components"
 family = 2
-order = 17
+order = 21
 authors = "Chung, Lu"
 year = "2002"
 title = "Connected Components in Random Graphs with Given Expected Degree Sequences"
@@ -494,7 +602,7 @@ starred = true
 [[paper]]
 id = "caldarelli2002"
 family = 2
-order = 18
+order = 22
 authors = "Caldarelli, Capocci, De Los Rios, Muñoz"
 year = "2002"
 title = "Scale-Free Networks from Varying Vertex Intrinsic Fitness"
@@ -506,7 +614,7 @@ status = "todo"
 [[paper]]
 id = "boguna2003"
 family = 2
-order = 19
+order = 23
 authors = "Boguñá, Pastor-Satorras"
 year = "2003"
 title = "Class of correlated random networks with hidden variables"
@@ -518,7 +626,7 @@ status = "todo"
 [[paper]]
 id = "park2003"
 family = 2
-order = 20
+order = 24
 authors = "Park, Newman"
 year = "2003"
 title = "Origin of degree correlations in the Internet and other networks"
@@ -530,7 +638,7 @@ status = "todo"
 [[paper]]
 id = "britton2006"
 family = 2
-order = 21
+order = 25
 authors = "Britton, Deijfen, Martin-Löf"
 year = "2006"
 title = "Generating Simple Random Graphs with Prescribed Degree Distribution"
@@ -542,7 +650,7 @@ status = "todo"
 [[paper]]
 id = "janson2009"
 family = 2
-order = 22
+order = 26
 authors = "Janson"
 year = "2009"
 title = "The probability that a random multigraph is simple"
@@ -554,7 +662,7 @@ status = "todo"
 [[paper]]
 id = "janson2009-giant"
 family = 2
-order = 23
+order = 27
 authors = "Janson, Luczak"
 year = "2009"
 title = "A new approach to the giant component problem"
@@ -566,7 +674,7 @@ status = "todo"
 [[paper]]
 id = "blanchet2013"
 family = 2
-order = 24
+order = 28
 authors = "Blanchet, Stauffer"
 year = "2013"
 title = "Characterizing optimal sampling of binary contingency tables via the configuration model"
@@ -578,7 +686,7 @@ status = "todo"
 [[paper]]
 id = "janson2014"
 family = 2
-order = 25
+order = 29
 authors = "Janson"
 year = "2014"
 title = "The probability that a random multigraph is simple. II"
@@ -591,7 +699,7 @@ builds_on = ["janson2009"]
 [[paper]]
 id = "kolesnik2014"
 family = 2
-order = 26
+order = 30
 authors = "Kolesnik, Wormald"
 year = "2014"
 title = "Lower bounds for the isoperimetric numbers of random regular graphs"
@@ -603,7 +711,7 @@ status = "todo"
 [[paper]]
 id = "squartini2015"
 family = 2
-order = 27
+order = 31
 authors = "Squartini, de Mol, den Hollander, Garlaschelli"
 year = "2015"
 title = "Breaking of Ensemble Equivalence in Networks"
@@ -615,7 +723,7 @@ status = "todo"
 [[paper]]
 id = "mckay2016"
 family = 2
-order = 28
+order = 32
 authors = "McKay, Skerman"
 year = "2016"
 title = "Degree sequences of random digraphs and bipartite graphs"
@@ -625,9 +733,21 @@ root = "Mckay2016"
 status = "todo"
 
 [[paper]]
+id = "ball2017"
+family = 2
+order = 33
+authors = "Ball, Neal"
+year = "2017"
+title = "The asymptotic variance of the giant component of configuration model random graphs"
+url = "https://doi.org/10.1214/16-aap1225"
+kind = "theory"
+root = "Ball2017"
+status = "todo"
+
+[[paper]]
 id = "janson2020"
 family = 2
-order = 29
+order = 34
 authors = "Janson"
 year = "2020"
 title = "Random graphs with given vertex degrees and switchings"
@@ -639,7 +759,7 @@ status = "todo"
 [[paper]]
 id = "van-der-hofstad2021"
 family = 2
-order = 30
+order = 35
 authors = "van der Hofstad"
 year = "2021"
 title = "The giant in random graphs is almost local"
@@ -652,7 +772,7 @@ note = "A preprint, on arXiv only (2103.11733)."
 [[paper]]
 id = "bhamidi2025"
 family = 2
-order = 31
+order = 36
 authors = "Bhamidi, Dhara, van der Hofstad"
 year = "2025"
 title = "Multiscale genesis of a tiny giant for percolation on scale-free random graphs"
@@ -678,9 +798,21 @@ root = "Price1976"
 status = "todo"
 
 [[paper]]
-id = "watts1998"
+id = "pittel1994"
 family = 3
 order = 2
+authors = "Pittel"
+year = "1994"
+title = "Note on the heights of random recursive trees and random m-ary search trees"
+url = "https://doi.org/10.1002/rsa.3240050207"
+kind = "theory"
+root = "Pittel1994"
+status = "todo"
+
+[[paper]]
+id = "watts1998"
+family = 3
+order = 3
 authors = "Watts, Strogatz"
 year = "1998"
 title = "Collective dynamics of ‘small-world’ networks"
@@ -693,7 +825,7 @@ starred = true
 [[paper]]
 id = "barabasi1999"
 family = 3
-order = 3
+order = 4
 authors = "Barabási, Albert"
 year = "1999"
 title = "Emergence of scaling in random networks"
@@ -706,7 +838,7 @@ starred = true
 [[paper]]
 id = "dorogovtsev2000"
 family = 3
-order = 4
+order = 5
 authors = "Dorogovtsev, Mendes, Samukhin"
 year = "2000"
 title = "Structure of Growing Networks with Preferential Linking"
@@ -718,7 +850,7 @@ status = "todo"
 [[paper]]
 id = "kleinberg2000"
 family = 3
-order = 5
+order = 6
 authors = "Kleinberg"
 year = "2000"
 title = "The small-world phenomenon: an algorithmic perspective"
@@ -730,7 +862,7 @@ status = "todo"
 [[paper]]
 id = "krapivsky2000"
 family = 3
-order = 6
+order = 7
 authors = "Krapivsky, Redner, Leyvraz"
 year = "2000"
 title = "Connectivity of Growing Random Networks"
@@ -742,7 +874,7 @@ status = "todo"
 [[paper]]
 id = "kumar2000"
 family = 3
-order = 7
+order = 8
 authors = "Kumar et al."
 year = "2000"
 title = "Stochastic models for the Web graph"
@@ -754,7 +886,7 @@ status = "todo"
 [[paper]]
 id = "barrat2000"
 family = 3
-order = 8
+order = 9
 authors = "Barrat, Weigt"
 year = "2000"
 title = "On the properties of small-world network models"
@@ -766,7 +898,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2001"
 family = 3
-order = 9
+order = 10
 authors = "Bollobás, Riordan, Spencer, Tusnády"
 year = "2001"
 title = "The degree sequence of a scale-free random graph process"
@@ -780,7 +912,7 @@ builds_on = ["barabasi1999"]
 [[paper]]
 id = "bianconi2001"
 family = 3
-order = 10
+order = 11
 authors = "Bianconi, Barabási"
 year = "2001"
 title = "Bose-Einstein Condensation in Complex Networks"
@@ -792,7 +924,7 @@ status = "todo"
 [[paper]]
 id = "callaway2001"
 family = 3
-order = 11
+order = 12
 authors = "Callaway, Hopcroft, Kleinberg, Newman, Strogatz"
 year = "2001"
 title = "Are randomly grown graphs really random?"
@@ -804,7 +936,7 @@ status = "todo"
 [[paper]]
 id = "krapivsky2001"
 family = 3
-order = 12
+order = 13
 authors = "Krapivsky, Redner"
 year = "2001"
 title = "Organization of growing random networks"
@@ -816,7 +948,7 @@ status = "todo"
 [[paper]]
 id = "albert2002"
 family = 3
-order = 13
+order = 14
 authors = "Albert, Barabási"
 year = "2002"
 title = "Statistical mechanics of complex networks"
@@ -828,7 +960,7 @@ status = "todo"
 [[paper]]
 id = "newman2003"
 family = 3
-order = 14
+order = 15
 authors = "Newman"
 year = "2003"
 title = "The Structure and Function of Complex Networks"
@@ -840,7 +972,7 @@ status = "todo"
 [[paper]]
 id = "boguna2004"
 family = 3
-order = 15
+order = 16
 authors = "Boguñá, Pastor-Satorras, Vespignani"
 year = "2004"
 title = "Cut-offs and finite size effects in scale-free networks"
@@ -852,7 +984,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2004"
 family = 3
-order = 16
+order = 17
 authors = "Bollobás, Riordan"
 year = "2004"
 title = "The Diameter of a Scale-Free Random Graph"
@@ -864,7 +996,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2005"
 family = 3
-order = 17
+order = 18
 authors = "Bollobás, Janson, Riordan"
 year = "2005"
 title = "The phase transition in the uniformly grown random graph has infinite order"
@@ -876,7 +1008,7 @@ status = "todo"
 [[paper]]
 id = "jacob2013"
 family = 3
-order = 18
+order = 19
 authors = "Jacob, Mörters"
 year = "2013"
 title = "A spatial preferential attachment model with local clustering"
@@ -889,7 +1021,7 @@ note = "In Algorithms and Models for the Web Graph (WAW 2013), Lecture Notes in 
 [[paper]]
 id = "hazra2026"
 family = 3
-order = 19
+order = 20
 authors = "Hazra, van der Hofstad, Ray"
 year = "2026"
 title = "Percolation on preferential attachment models"
@@ -1215,9 +1347,21 @@ root = "Bode2015"
 status = "todo"
 
 [[paper]]
-id = "ostroumova-prokhorenkova2017"
+id = "fountoulakis2015"
 family = 5
 order = 6
+authors = "Fountoulakis"
+year = "2015"
+title = "On a geometrization of the Chung-Lu model for complex networks"
+url = "https://doi.org/10.1093/comnet/cnu049"
+kind = "theory"
+root = "Fountoulakis2015"
+status = "todo"
+
+[[paper]]
+id = "ostroumova-prokhorenkova2017"
+family = 5
+order = 7
 authors = "Ostroumova Prokhorenkova, Prałat, Raigorodskii"
 year = "2017"
 title = "Modularity in several random graph models"
@@ -1229,7 +1373,7 @@ status = "todo"
 [[paper]]
 id = "feldman2017"
 family = 5
-order = 7
+order = 8
 authors = "Feldman, Grigorescu, Reyzin, Vempala, Xiao"
 year = "2017"
 title = "Statistical algorithms and a lower bound for detecting planted cliques"
@@ -1241,7 +1385,7 @@ status = "todo"
 [[paper]]
 id = "mcdiarmid2018"
 family = 5
-order = 8
+order = 9
 authors = "McDiarmid, Skerman"
 year = "2018"
 title = "Modularity of regular and treelike graphs"
@@ -1253,7 +1397,7 @@ status = "todo"
 [[paper]]
 id = "mcdiarmid2020"
 family = 5
-order = 9
+order = 10
 authors = "McDiarmid, Skerman"
 year = "2020"
 title = "Modularity of Erdős-Rényi random graphs"
@@ -1266,7 +1410,7 @@ starred = true
 [[paper]]
 id = "kaminski2022"
 family = 5
-order = 10
+order = 11
 authors = "Kamiński, Pankratz, Prałat, Théberge"
 year = "2022"
 title = "Modularity of the ABCD random graph model with community structure"
@@ -1279,7 +1423,7 @@ builds_on = ["abcd"]
 [[paper]]
 id = "chellig2022"
 family = 5
-order = 11
+order = 12
 authors = "Chellig, Fountoulakis, Skerman"
 year = "2022"
 title = "The modularity of random graphs on the hyperbolic plane"
@@ -1291,7 +1435,7 @@ status = "todo"
 [[paper]]
 id = "giroire2022"
 family = 5
-order = 12
+order = 13
 authors = "Giroire, Nisse, Trolliet, Sulkowska"
 year = "2022"
 title = "Preferential attachment hypergraph with high modularity"
@@ -1303,7 +1447,7 @@ status = "todo"
 [[paper]]
 id = "lichev2022"
 family = 5
-order = 13
+order = 14
 authors = "Lichev, Mitsche"
 year = "2022"
 title = "On the modularity of 3-regular random graphs and random graphs with given degree sequences"
@@ -1315,7 +1459,7 @@ status = "todo"
 [[paper]]
 id = "balogh2023"
 family = 5
-order = 14
+order = 15
 authors = "Balogh, Kovács, Palla"
 year = "2023"
 title = "Maximally modular structure of growing hyperbolic networks"
@@ -1327,7 +1471,7 @@ status = "todo"
 [[paper]]
 id = "van-der-hofstad2023"
 family = 5
-order = 15
+order = 16
 authors = "van der Hofstad, van der Hoorn, Maitra"
 year = "2023"
 title = "Local limits of spatial inhomogeneous random graphs"
@@ -1339,7 +1483,7 @@ status = "todo"
 [[paper]]
 id = "barrett2025"
 family = 5
-order = 16
+order = 17
 authors = "Barrett, Kamiński, Prałat, Théberge"
 year = "2025"
 title = "Self-similarity of communities of the ABCD model"
@@ -1352,7 +1496,7 @@ builds_on = ["abcd"]
 [[paper]]
 id = "rybarczyk2026"
 family = 5
-order = 17
+order = 18
 authors = "Rybarczyk, Sulkowska"
 year = "2026"
 title = "Modularity of Preferential Attachment Graphs"
@@ -1367,9 +1511,21 @@ note = "In the 43rd International Symposium on Theoretical Aspects of Computer S
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "rucinski1988"
+id = "bollobas1981"
 family = 6
 order = 1
+authors = "Bollobás"
+year = "1981"
+title = "Threshold functions for small subgraphs"
+url = "https://doi.org/10.1017/s0305004100058655"
+kind = "theory"
+root = "Bollobas1981"
+status = "todo"
+
+[[paper]]
+id = "rucinski1988"
+family = 6
+order = 2
 authors = "Ruciński"
 year = "1988"
 title = "When are small subgraphs of a random graph normally distributed?"
@@ -1380,9 +1536,22 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "milo2002"
+family = 6
+order = 3
+authors = "Milo, Shen-Orr, Itzkovitz, Kashtan, Chklovskii, Alon"
+year = "2002"
+title = "Network Motifs: Simple Building Blocks of Complex Networks"
+url = "https://doi.org/10.1126/science.298.5594.824"
+kind = "method+empirical"
+root = "Milo2002"
+status = "todo"
+starred = true
+
+[[paper]]
 id = "itzkovitz2003"
 family = 6
-order = 2
+order = 4
 authors = "Itzkovitz, Milo, Kashtan, Ziv, Alon"
 year = "2003"
 title = "Subgraphs in random networks"
@@ -1392,9 +1561,21 @@ root = "Itzkovitz2003"
 status = "todo"
 
 [[paper]]
+id = "wernicke2006"
+family = 6
+order = 5
+authors = "Wernicke"
+year = "2006"
+title = "Efficient Detection of Network Motifs"
+url = "https://doi.org/10.1109/tcbb.2006.51"
+kind = "theory+algorithm"
+root = "Wernicke2006"
+status = "todo"
+
+[[paper]]
 id = "picard2008"
 family = 6
-order = 3
+order = 6
 authors = "Picard, Daudin, Koskas, Schbath, Robin"
 year = "2008"
 title = "Assessing the Exceptionality of Network Motifs"
@@ -1406,7 +1587,7 @@ status = "todo"
 [[paper]]
 id = "bhattacharyya2015"
 family = 6
-order = 4
+order = 7
 authors = "Bhattacharyya, Bickel"
 year = "2015"
 title = "Subsampling bootstrap of count features of networks"
@@ -1418,7 +1599,7 @@ status = "todo"
 [[paper]]
 id = "kaur2021"
 family = 6
-order = 5
+order = 8
 authors = "Kaur, Röllin"
 year = "2021"
 title = "Higher-order fluctuations in dense random graph models"
@@ -1430,7 +1611,7 @@ status = "todo"
 [[paper]]
 id = "bhattacharya2022"
 family = 6
-order = 6
+order = 9
 authors = "Bhattacharya, Das, Mukherjee"
 year = "2022"
 title = "Motif estimation via subgraph sampling: The fourth-moment phenomenon"
@@ -1442,7 +1623,7 @@ status = "todo"
 [[paper]]
 id = "bhattacharya2023"
 family = 6
-order = 7
+order = 10
 authors = "Bhattacharya, Chatterjee, Janson"
 year = "2023"
 title = "Fluctuations of subgraph counts in graphon based random graphs"
@@ -1456,9 +1637,107 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "burton1989"
+id = "broadbent1957"
 family = 7
 order = 1
+authors = "Broadbent, Hammersley"
+year = "1957"
+title = "Percolation processes: I. Crystals and mazes"
+url = "https://doi.org/10.1017/s0305004100032680"
+kind = "theory"
+root = "Broadbent1957"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "hammersley1957"
+family = 7
+order = 2
+authors = "Hammersley"
+year = "1957"
+title = "Percolation Processes: Lower Bounds for the Critical Probability"
+url = "https://doi.org/10.1214/aoms/1177706894"
+kind = "theory"
+root = "Hammersley1957"
+status = "todo"
+
+[[paper]]
+id = "harris1960"
+family = 7
+order = 3
+authors = "Harris"
+year = "1960"
+title = "A lower bound for the critical probability in a certain percolation process"
+url = "https://doi.org/10.1017/s0305004100034241"
+kind = "theory"
+root = "Harris1960"
+status = "todo"
+
+[[paper]]
+id = "chalupa1979"
+family = 7
+order = 4
+authors = "Chalupa, Leath, Reich"
+year = "1979"
+title = "Bootstrap percolation on a Bethe lattice"
+url = "https://doi.org/10.1088/0022-3719/12/1/008"
+kind = "theory"
+root = "Chalupa1979"
+status = "todo"
+
+[[paper]]
+id = "kesten1980"
+family = 7
+order = 5
+authors = "Kesten"
+year = "1980"
+title = "The critical probability of bond percolation on the square lattice equals 1/2"
+url = "https://doi.org/10.1007/bf01197577"
+kind = "theory"
+root = "Kesten1980"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "ajtai1982"
+family = 7
+order = 6
+authors = "Ajtai, Komlós, Szemerédi"
+year = "1982"
+title = "Largest random component of a k-cube"
+url = "https://doi.org/10.1007/bf02579276"
+kind = "theory"
+root = "Ajtai1982"
+status = "todo"
+
+[[paper]]
+id = "aizenman1987-sharpness"
+family = 7
+order = 7
+authors = "Aizenman, Barsky"
+year = "1987"
+title = "Sharpness of the phase transition in percolation models"
+url = "https://doi.org/10.1007/bf01212322"
+kind = "theory"
+root = "Aizenman1987Sharpness"
+status = "todo"
+
+[[paper]]
+id = "aizenman1987-uniqueness"
+family = 7
+order = 8
+authors = "Aizenman, Kesten, Newman"
+year = "1987"
+title = "Uniqueness of the infinite cluster and continuity of connectivity functions for short and long range percolation"
+url = "https://doi.org/10.1007/bf01219071"
+kind = "theory"
+root = "Aizenman1987Uniqueness"
+status = "todo"
+
+[[paper]]
+id = "burton1989"
+family = 7
+order = 9
 authors = "Burton, Keane"
 year = "1989"
 title = "Density and uniqueness in percolation"
@@ -1468,9 +1747,21 @@ root = "Burton1989"
 status = "todo"
 
 [[paper]]
+id = "lyons1989"
+family = 7
+order = 10
+authors = "Lyons"
+year = "1989"
+title = "The Ising model and percolation on trees and tree-like graphs"
+url = "https://doi.org/10.1007/bf01217911"
+kind = "theory"
+root = "Lyons1989"
+status = "todo"
+
+[[paper]]
 id = "lyons1990"
 family = 7
-order = 2
+order = 11
 authors = "Lyons"
 year = "1990"
 title = "Random Walks and Percolation on Trees"
@@ -1480,9 +1771,21 @@ root = "Lyons1990"
 status = "todo"
 
 [[paper]]
+id = "hara1990"
+family = 7
+order = 12
+authors = "Hara, Slade"
+year = "1990"
+title = "Mean-field critical behaviour for percolation in high dimensions"
+url = "https://doi.org/10.1007/bf02108785"
+kind = "theory"
+root = "Hara1990"
+status = "todo"
+
+[[paper]]
 id = "bollobas1992"
 family = 7
-order = 3
+order = 13
 authors = "Bollobás, Kohayakawa, Łuczak"
 year = "1992"
 title = "The Evolution of Random Subgraphs of the Cube"
@@ -1492,9 +1795,33 @@ root = "Bollobas1992"
 status = "todo"
 
 [[paper]]
+id = "benjamini1996"
+family = 7
+order = 14
+authors = "Benjamini, Schramm"
+year = "1996"
+title = "Percolation Beyond Z^d, Many Questions and a Few Answers"
+url = "https://doi.org/10.1214/ecp.v1-978"
+kind = "theory"
+root = "Benjamini1996"
+status = "todo"
+
+[[paper]]
+id = "haggstrom1997"
+family = 7
+order = 15
+authors = "Häggström"
+year = "1997"
+title = "Infinite clusters in dependent automorphism invariant percolation on trees"
+url = "https://doi.org/10.1214/aop/1024404518"
+kind = "theory"
+root = "Haggstrom1997"
+status = "todo"
+
+[[paper]]
 id = "benjamini1998"
 family = 7
-order = 4
+order = 16
 authors = "Benjamini, Pemantle, Peres"
 year = "1998"
 title = "Unpredictable paths and percolation"
@@ -1506,7 +1833,7 @@ status = "todo"
 [[paper]]
 id = "benjamini1999"
 family = 7
-order = 5
+order = 17
 authors = "Benjamini, Lyons, Peres, Schramm"
 year = "1999"
 title = "Group-invariant Percolation on Graphs"
@@ -1518,7 +1845,7 @@ status = "todo"
 [[paper]]
 id = "janson1999"
 family = 7
-order = 6
+order = 18
 authors = "Janson"
 year = "1999"
 title = "One, Two and Three Times log n/n for Paths in a Complete Graph with Random Weights"
@@ -1530,7 +1857,7 @@ status = "todo"
 [[paper]]
 id = "callaway2000"
 family = 7
-order = 7
+order = 19
 authors = "Callaway, Newman, Strogatz, Watts"
 year = "2000"
 title = "Network Robustness and Fragility: Percolation on Random Graphs"
@@ -1543,7 +1870,7 @@ starred = true
 [[paper]]
 id = "cohen2000"
 family = 7
-order = 8
+order = 20
 authors = "Cohen, Erez, ben-Avraham, Havlin"
 year = "2000"
 title = "Resilience of the Internet to Random Breakdowns"
@@ -1555,7 +1882,7 @@ status = "todo"
 [[paper]]
 id = "moore2000-exact"
 family = 7
-order = 9
+order = 21
 authors = "Moore, Newman"
 year = "2000"
 title = "Exact solution of site and bond percolation on small-world networks"
@@ -1565,9 +1892,21 @@ root = "Moore2000Exact"
 status = "todo"
 
 [[paper]]
+id = "goerdt2001"
+family = 7
+order = 22
+authors = "Goerdt"
+year = "2001"
+title = "The giant component threshold for random regular graphs with edge faults"
+url = "https://doi.org/10.1016/s0304-3975(00)00015-3"
+kind = "theory"
+root = "Goerdt2001"
+status = "todo"
+
+[[paper]]
 id = "alon2004"
 family = 7
-order = 10
+order = 23
 authors = "Alon, Benjamini, Stacey"
 year = "2004"
 title = "Percolation on finite graphs and isoperimetric inequalities"
@@ -1580,7 +1919,7 @@ starred = true
 [[paper]]
 id = "bollobas2004-robustness"
 family = 7
-order = 11
+order = 24
 authors = "Bollobás, Riordan"
 year = "2004"
 title = "Robustness and Vulnerability of Scale-Free Random Graphs"
@@ -1592,7 +1931,7 @@ status = "todo"
 [[paper]]
 id = "frieze2004"
 family = 7
-order = 12
+order = 25
 authors = "Frieze, Krivelevich, Martin"
 year = "2004"
 title = "The emergence of a giant component in random subgraphs of pseudo-random graphs"
@@ -1604,7 +1943,7 @@ status = "todo"
 [[paper]]
 id = "borgs2005"
 family = 7
-order = 13
+order = 26
 authors = "Borgs, Chayes, van der Hofstad, Slade, Spencer"
 year = "2005"
 title = "Random subgraphs of finite graphs: I. The scaling window under the triangle condition"
@@ -1616,7 +1955,7 @@ status = "todo"
 [[paper]]
 id = "derenyi2005"
 family = 7
-order = 14
+order = 27
 authors = "Derényi, Palla, Vicsek"
 year = "2005"
 title = "Clique Percolation in Random Networks"
@@ -1628,7 +1967,7 @@ status = "todo"
 [[paper]]
 id = "balogh2006"
 family = 7
-order = 15
+order = 28
 authors = "Balogh, Peres, Pete"
 year = "2006"
 title = "Bootstrap Percolation on Infinite Trees and Non-Amenable Groups"
@@ -1640,7 +1979,7 @@ status = "todo"
 [[paper]]
 id = "borgs2006-random"
 family = 7
-order = 16
+order = 29
 authors = "Borgs, Chayes, van der Hofstad, Slade, Spencer"
 year = "2006"
 title = "Random subgraphs of finite graphs: III. The phase transition for the n-cube"
@@ -1652,7 +1991,7 @@ status = "todo"
 [[paper]]
 id = "fountoulakis2007"
 family = 7
-order = 17
+order = 30
 authors = "Fountoulakis"
 year = "2007"
 title = "Percolation on Sparse Random Graphs with Given Degree Sequence"
@@ -1662,9 +2001,21 @@ root = "Fountoulakis2007"
 status = "todo"
 
 [[paper]]
+id = "balogh2007"
+family = 7
+order = 31
+authors = "Balogh, Pittel"
+year = "2007"
+title = "Bootstrap percolation on the random regular graph"
+url = "https://doi.org/10.1002/rsa.20158"
+kind = "theory"
+root = "Balogh2007"
+status = "todo"
+
+[[paper]]
 id = "pittel2008"
 family = 7
-order = 18
+order = 32
 authors = "Pittel"
 year = "2008"
 title = "Edge percolation on a random regular graph of low degree"
@@ -1676,7 +2027,7 @@ status = "todo"
 [[paper]]
 id = "achlioptas2009"
 family = 7
-order = 19
+order = 33
 authors = "Achlioptas, D'Souza, Spencer"
 year = "2009"
 title = "Explosive Percolation in Random Networks"
@@ -1688,7 +2039,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2009-clique"
 family = 7
-order = 20
+order = 34
 authors = "Bollobás, Riordan"
 year = "2009"
 title = "Clique percolation"
@@ -1700,7 +2051,7 @@ status = "todo"
 [[paper]]
 id = "janson2009-percolation"
 family = 7
-order = 21
+order = 35
 authors = "Janson"
 year = "2009"
 title = "On percolation in random graphs with given vertex degrees"
@@ -1712,7 +2063,7 @@ status = "todo"
 [[paper]]
 id = "nachmias2009"
 family = 7
-order = 22
+order = 36
 authors = "Nachmias"
 year = "2009"
 title = "Mean-Field Conditions for Percolation on Finite Graphs"
@@ -1724,7 +2075,7 @@ status = "todo"
 [[paper]]
 id = "amini2010"
 family = 7
-order = 23
+order = 37
 authors = "Amini"
 year = "2010"
 title = "Bootstrap Percolation and Diffusion in Random Graphs with Given Vertex Degrees"
@@ -1736,7 +2087,7 @@ status = "todo"
 [[paper]]
 id = "bhamidi2010"
 family = 7
-order = 24
+order = 38
 authors = "Bhamidi, van der Hofstad, Hooghiemstra"
 year = "2010"
 title = "First passage percolation on random graphs with finite mean degrees"
@@ -1748,7 +2099,7 @@ status = "todo"
 [[paper]]
 id = "bollobas2010"
 family = 7
-order = 25
+order = 39
 authors = "Bollobás, Borgs, Chayes, Riordan"
 year = "2010"
 title = "Percolation on dense graph sequences"
@@ -1760,7 +2111,7 @@ status = "todo"
 [[paper]]
 id = "nachmias2010"
 family = 7
-order = 26
+order = 40
 authors = "Nachmias, Peres"
 year = "2010"
 title = "Critical percolation on random regular graphs"
@@ -1772,7 +2123,7 @@ status = "todo"
 [[paper]]
 id = "janson2012"
 family = 7
-order = 27
+order = 41
 authors = "Janson, Łuczak, Turova, Vallier"
 year = "2012"
 title = "Bootstrap percolation on the random graph G(n,p)"
@@ -1784,7 +2135,7 @@ status = "todo"
 [[paper]]
 id = "riordan2012"
 family = 7
-order = 28
+order = 42
 authors = "Riordan, Warnke"
 year = "2012"
 title = "Achlioptas process phase transitions are continuous"
@@ -1796,7 +2147,7 @@ status = "todo"
 [[paper]]
 id = "deijfen2013"
 family = 7
-order = 29
+order = 43
 authors = "Deijfen, van der Hofstad, Hooghiemstra"
 year = "2013"
 title = "Scale-free percolation"
@@ -1808,7 +2159,7 @@ status = "todo"
 [[paper]]
 id = "hamilton2014"
 family = 7
-order = 30
+order = 44
 authors = "Hamilton, Pryadko"
 year = "2014"
 title = "Tight Lower Bound for Percolation Threshold on an Infinite Graph"
@@ -1820,7 +2171,7 @@ status = "todo"
 [[paper]]
 id = "karrer2014"
 family = 7
-order = 31
+order = 45
 authors = "Karrer, Newman, Zdeborová"
 year = "2014"
 title = "Percolation on Sparse Networks"
@@ -1832,7 +2183,7 @@ status = "todo"
 [[paper]]
 id = "duminil-copin2016"
 family = 7
-order = 32
+order = 46
 authors = "Duminil-Copin, Tassion"
 year = "2016"
 title = "A New Proof of the Sharpness of the Phase Transition for Bernoulli Percolation and the Ising Model"
@@ -1844,7 +2195,7 @@ status = "todo"
 [[paper]]
 id = "heydenreich2017"
 family = 7
-order = 33
+order = 47
 authors = "Heydenreich, Hulshof, Jorritsma"
 year = "2017"
 title = "Structures in supercritical scale-free percolation"
@@ -1856,7 +2207,7 @@ status = "todo"
 [[paper]]
 id = "van-der-hofstad2024"
 family = 7
-order = 34
+order = 48
 authors = "van der Hofstad, Pandey"
 year = "2024"
 title = "Connectivity of random graphs after centrality-based vertex removal"

@@ -4,7 +4,8 @@
 
 Lean 4 formalizations of papers on random graphs: the probability of random graph models, their
 thresholds and phase transitions, degree distributions and distances, small worlds and growth, graph
-limits, and random graphs with geometry or planted structure.
+limits, random graphs with geometry or planted structure, the counts of subgraphs and motifs, and
+percolation.
 
 This repository is a hub of theory in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library [`NetSciRandomGraphs`](NetSciRandomGraphs), for what two or more of its
@@ -24,12 +25,14 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 9 | 1 | 0 | 1 | 7 |
-| [2. Degree-constrained ensembles](#2-degree-constrained-ensembles) | 15 | 0 | 0 | 0 | 15 |
-| [3. Small worlds and growth](#3-small-worlds-and-growth) | 12 | 0 | 0 | 0 | 12 |
-| [4. Graph limits](#4-graph-limits) | 9 | 0 | 0 | 0 | 9 |
-| [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 12 | 0 | 0 | 0 | 12 |
-| **All** | **57** | **1** | **0** | **1** | **55** |
+| [1. Independent edges and phase transitions](#1-independent-edges-and-phase-transitions) | 17 | 1 | 0 | 1 | 15 |
+| [2. Degree-constrained ensembles](#2-degree-constrained-ensembles) | 31 | 0 | 0 | 0 | 31 |
+| [3. Small worlds and growth](#3-small-worlds-and-growth) | 19 | 0 | 0 | 0 | 19 |
+| [4. Graph limits](#4-graph-limits) | 20 | 0 | 0 | 0 | 20 |
+| [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 17 | 0 | 0 | 0 | 17 |
+| [6. Subgraph counts and motifs](#6-subgraph-counts-and-motifs) | 7 | 0 | 0 | 0 | 7 |
+| [7. Percolation](#7-percolation) | 34 | 0 | 0 | 0 | 34 |
+| **All** | **145** | **1** | **0** | **1** | **143** |
 
 <!-- END catalog:summary -->
 
@@ -47,33 +50,57 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Independent edges and phase transitions
 
+- [ ] Solomonoff, Rapoport (1951), [Connectivity of random nets](https://doi.org/10.1007/bf02478357)
 - [ ] ★ Erdős, Rényi (1959), [On random graphs. I](https://doi.org/10.5486/pmd.1959.6.3-4.12), partly covered by lean4-erdos1960
 - [ ] Gilbert (1959), [Random Graphs](https://doi.org/10.1214/aoms/1177706098)
+- [ ] Rényi (1959), [On connected graphs, I](https://real.mtak.hu/200956/)
 - [x] ★ Erdős, Rényi (1960), [On the evolution of random graphs](https://static.renyi.hu/~p_erdos/1960-10.pdf): [lean4-erdos1960](https://github.com/formal-network-science/lean4-erdos1960)
+- [ ] Pavlov (1979), [A case of limit distribution of the maximal volume on a tree in a random forest](https://doi.org/10.1007/bf01224845)
 - [ ] Bollobás (1984), [The evolution of random graphs](https://doi.org/10.1090/S0002-9947-1984-0756039-5)
+- [ ] Stepanov (1988), [On some features of the structure of a random graph near a critical point](https://doi.org/10.1137/1132091)
 - [ ] Łuczak (1990), [Component behavior near the critical point of the random graph process](https://doi.org/10.1002/rsa.3240010305)
+- [ ] Łuczak (1991), [Cycles in a random graph near the critical point](https://doi.org/10.1002/rsa.3240020405)
 - [ ] Janson, Knuth, Łuczak, Pittel (1993), [The birth of the giant component](https://doi.org/10.1002/rsa.3240040303)
+- [ ] Pittel, Spencer, Wormald (1996), [Sudden Emergence of a Giant k-Core in a Random Graph](https://doi.org/10.1006/jctb.1996.0036)
 - [ ] Aldous (1997), [Brownian excursions, critical random graphs and the multiplicative coalescent](https://doi.org/10.1214/aop/1024404421)
 - [ ] Söderberg (2002), [General formalism for inhomogeneous random graphs](https://doi.org/10.1103/PhysRevE.66.066121)
+- [ ] Achlioptas, Naor (2005), [The two possible values of the chromatic number of a random graph](https://doi.org/10.4007/annals.2005.162.1335)
 - [ ] ★ Bollobás, Janson, Riordan (2007), [The phase transition in inhomogeneous random graphs](https://doi.org/10.1002/rsa.20168)
+- [ ] Janson, Luczak (2008), [Susceptibility in subcritical random graphs](https://doi.org/10.1063/1.2982848)
 
 ### 2. Degree-constrained ensembles
 
 - [ ] Bender, Canfield (1978), [The Asymptotic Number of Labeled Graphs with Given Degree Sequences](https://doi.org/10.1016/0097-3165(78)90059-6)
 - [ ] ★ Bollobás (1980), [A Probabilistic Proof of an Asymptotic Formula for the Number of Labelled Regular Graphs](https://doi.org/10.1016/S0195-6698(80)80030-8)
+- [ ] McKay, Wormald (1984), [Automorphisms of random graphs with specified vertices](https://doi.org/10.1007/bf02579144)
+- [ ] McKay (1985), [Asymptotics for Symmetric 0-1 Matrices with Prescribed Row Sums](https://users.cecs.anu.edu.au/~bdm/papers/SymmetricAsympt.pdf)
+- [ ] Bollobás, McKay (1986), [The number of matchings in random regular graphs and bipartite graphs](https://doi.org/10.1016/0095-8956(86)90029-8)
+- [ ] McKay, Wormald (1990), [Asymptotic Enumeration by Degree Sequence of Graphs of High Degree](https://doi.org/10.1016/s0195-6698(13)80042-x)
 - [ ] ★ McKay, Wormald (1991), [Asymptotic enumeration by degree sequence of graphs with degrees o(n^(1/2))](https://doi.org/10.1007/BF01275671)
 - [ ] ★ Molloy, Reed (1995), [A critical point for random graphs with a given degree sequence](https://doi.org/10.1002/rsa.3240060204)
+- [ ] Frieze, Jerrum, Molloy, Robinson, Wormald (1996), [Generating and counting Hamilton cycles in random regular graphs](https://doi.org/10.1006/jagm.1996.0042)
+- [ ] Molloy, Robalewska, Robinson, Wormald (1997), [1-factorizations of random regular graphs](https://doi.org/10.1002/(sici)1098-2418(199705)10:3<305::aid-rsa1>3.0.co;2-%23)
 - [ ] Molloy, Reed (1998), [The Size of the Giant Component of a Random Graph with a Given Degree Sequence](https://doi.org/10.1017/S0963548398003526)
 - [ ] Wormald (1999), [Models of Random Regular Graphs](https://doi.org/10.1017/cbo9780511721335.010)
 - [ ] Newman, Strogatz, Watts (2001), [Random graphs with arbitrary degree distributions and their applications](https://doi.org/10.1103/PhysRevE.64.026118)
+- [ ] Aiello, Chung, Lu (2001), [A Random Graph Model for Power Law Graphs](https://doi.org/10.1080/10586458.2001.10504428)
+- [ ] Kim, Wormald (2001), [Random Matchings Which Induce Hamilton Cycles and Hamiltonian Decompositions of Random Regular Graphs](https://doi.org/10.1006/jctb.2000.1991)
 - [ ] Chung, Lu (2002), [The average distances in random graphs with given expected degrees](https://doi.org/10.1073/pnas.252631999)
 - [ ] ★ Chung, Lu (2002), [Connected Components in Random Graphs with Given Expected Degree Sequences](https://doi.org/10.1007/pl00012580)
+- [ ] Caldarelli, Capocci, De Los Rios, Muñoz (2002), [Scale-Free Networks from Varying Vertex Intrinsic Fitness](https://doi.org/10.1103/PhysRevLett.89.258702)
+- [ ] Boguñá, Pastor-Satorras (2003), [Class of correlated random networks with hidden variables](https://doi.org/10.1103/PhysRevE.68.036112)
+- [ ] Park, Newman (2003), [Origin of degree correlations in the Internet and other networks](https://doi.org/10.1103/PhysRevE.68.026112)
 - [ ] Britton, Deijfen, Martin-Löf (2006), [Generating Simple Random Graphs with Prescribed Degree Distribution](https://doi.org/10.1007/s10955-006-9168-x)
 - [ ] Janson (2009), [The probability that a random multigraph is simple](https://doi.org/10.1017/S0963548308009644)
 - [ ] Janson, Luczak (2009), [A new approach to the giant component problem](https://doi.org/10.1002/rsa.20231)
+- [ ] Blanchet, Stauffer (2013), [Characterizing optimal sampling of binary contingency tables via the configuration model](https://doi.org/10.1002/rsa.20403)
 - [ ] Janson (2014), [The probability that a random multigraph is simple. II](https://doi.org/10.1239/jap/1417528471)
+- [ ] Kolesnik, Wormald (2014), [Lower bounds for the isoperimetric numbers of random regular graphs](https://doi.org/10.1137/120891265)
 - [ ] Squartini, de Mol, den Hollander, Garlaschelli (2015), [Breaking of Ensemble Equivalence in Networks](https://doi.org/10.1103/PhysRevLett.115.268701)
+- [ ] McKay, Skerman (2016), [Degree sequences of random digraphs and bipartite graphs](https://doi.org/10.4310/joc.2016.v7.n1.a2)
 - [ ] Janson (2020), [Random graphs with given vertex degrees and switchings](https://doi.org/10.1002/rsa.20911)
+- [ ] van der Hofstad (2021), [The giant in random graphs is almost local](https://arxiv.org/abs/2103.11733)
+- [ ] Bhamidi, Dhara, van der Hofstad (2025), [Multiscale genesis of a tiny giant for percolation on scale-free random graphs](https://doi.org/10.1214/24-aop1735)
 
 ### 3. Small worlds and growth
 
@@ -84,23 +111,41 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Kleinberg (2000), [The small-world phenomenon: an algorithmic perspective](https://doi.org/10.1145/335305.335325)
 - [ ] Krapivsky, Redner, Leyvraz (2000), [Connectivity of Growing Random Networks](https://doi.org/10.1103/PhysRevLett.85.4629)
 - [ ] Kumar et al. (2000), [Stochastic models for the Web graph](https://doi.org/10.1109/SFCS.2000.892065)
+- [ ] Barrat, Weigt (2000), [On the properties of small-world network models](https://doi.org/10.1007/s100510050067)
 - [ ] ★ Bollobás, Riordan, Spencer, Tusnády (2001), [The degree sequence of a scale-free random graph process](https://doi.org/10.1002/rsa.1009)
+- [ ] Bianconi, Barabási (2001), [Bose-Einstein Condensation in Complex Networks](https://doi.org/10.1103/PhysRevLett.86.5632)
+- [ ] Callaway, Hopcroft, Kleinberg, Newman, Strogatz (2001), [Are randomly grown graphs really random?](https://doi.org/10.1103/PhysRevE.64.041902)
+- [ ] Krapivsky, Redner (2001), [Organization of growing random networks](https://doi.org/10.1103/PhysRevE.63.066123)
 - [ ] Albert, Barabási (2002), [Statistical mechanics of complex networks](https://doi.org/10.1103/RevModPhys.74.47)
 - [ ] Newman (2003), [The Structure and Function of Complex Networks](https://doi.org/10.1137/S003614450342480)
 - [ ] Boguñá, Pastor-Satorras, Vespignani (2004), [Cut-offs and finite size effects in scale-free networks](https://doi.org/10.1140/epjb/e2004-00038-8)
 - [ ] Bollobás, Riordan (2004), [The Diameter of a Scale-Free Random Graph](https://doi.org/10.1007/s00493-004-0002-2)
+- [ ] Bollobás, Janson, Riordan (2005), [The phase transition in the uniformly grown random graph has infinite order](https://doi.org/10.1002/rsa.20041)
+- [ ] Jacob, Mörters (2013), [A spatial preferential attachment model with local clustering](https://doi.org/10.1007/978-3-319-03536-9_2)
+- [ ] Hazra, van der Hofstad, Ray (2026), [Percolation on preferential attachment models](https://doi.org/10.1214/26-ejp1557)
 
 ### 4. Graph limits
 
+- [ ] Chung, Graham, Wilson (1989), [Quasi-random graphs](https://doi.org/10.1007/bf02125347)
+- [ ] Kohayakawa (1997), [Szemerédi's regularity lemma for sparse graphs](https://doi.org/10.1007/978-3-642-60539-0_16)
 - [ ] Frieze, Kannan (1999), [Quick Approximation to Matrices and Applications](https://doi.org/10.1007/s004930050052)
 - [ ] Benjamini, Schramm (2001), [Recurrence of Distributional Limits of Finite Planar Graphs](https://doi.org/10.1214/ejp.v6-96)
 - [ ] ★ Lovász, Szegedy (2006), [Limits of dense graph sequences](https://doi.org/10.1016/j.jctb.2006.05.002)
+- [ ] Borgs, Chayes, Lovász, Sós, Vesztergombi (2006), [Counting Graph Homomorphisms](https://doi.org/10.1007/3-540-33700-8_18)
 - [ ] Lovász, Szegedy (2007), [Szemerédi’s Lemma for the Analyst](https://doi.org/10.1007/s00039-007-0599-6)
+- [ ] Aldous, Lyons (2007), [Processes on Unimodular Random Networks](https://doi.org/10.1214/ejp.v12-463)
 - [ ] ★ Borgs, Chayes, Lovász, Sós, Vesztergombi (2008), [Convergent sequences of dense graphs I: Subgraph frequencies, metric properties and testing](https://doi.org/10.1016/j.aim.2008.07.008)
 - [ ] Diaconis, Janson (2008), [Graph limits and exchangeable random graphs](https://arxiv.org/abs/0712.2749)
+- [ ] Diaconis, Holmes, Janson (2008), [Threshold graph limits and random threshold graphs](https://doi.org/10.1080/15427951.2008.10129166)
+- [ ] Bollobás, Riordan (2009), [Metrics for sparse graphs](https://doi.org/10.1017/cbo9781107325975.009)
 - [ ] Chatterjee, Varadhan (2011), [The large deviation principle for the Erdős-Rényi random graph](https://doi.org/10.1016/j.ejc.2011.03.014)
 - [ ] Borgs, Chayes, Lovász, Sós, Vesztergombi (2012), [Convergent sequences of dense graphs II. Multiway cuts and statistical physics](https://doi.org/10.4007/annals.2012.176.1.2)
+- [ ] Janson (2013), [Graphons, cut norm and distance, couplings and rearrangements](https://nyjm.albany.edu/m/2013/4.html)
 - [ ] Borgs, Chayes, Cohn, Zhao (2019), [An Lp theory of sparse graph convergence I: Limits, sparse random graph models, and power law distributions](https://doi.org/10.1090/tran/7543)
+- [ ] Alimohammadi, Borgs, Saberi (2023), [Locality of Random Digraphs on Expanders](https://doi.org/10.1214/22-aop1618)
+- [ ] Den Hollander, Markering (2023), [Breaking of ensemble equivalence for dense random graphs under a single constraint](https://doi.org/10.1017/jpr.2022.127)
+- [ ] Abraham, Delmas, Weibel (2025), [Probability-graphons: Limits of large dense weighted graphs](https://doi.org/10.5802/igt.7)
+- [ ] Chatterjee, Dan, Bhattacharya (2026), [Higher-order graphon theory: Fluctuations, degeneracies and inference](https://doi.org/10.1214/26-aos2644)
 
 ### 5. Geometry and planted structure
 
@@ -110,12 +155,64 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Gugelmann, Panagiotou, Peter (2012), [Random Hyperbolic Graphs: Degree Sequence and Clustering](https://doi.org/10.1007/978-3-642-31585-5_51)
 - [ ] Bode, Fountoulakis, Müller (2015), [On the Largest Component of a Hyperbolic Model of Complex Networks](https://doi.org/10.37236/4958)
 - [ ] Ostroumova Prokhorenkova, Prałat, Raigorodskii (2017), [Modularity in several random graph models](https://doi.org/10.1016/j.endm.2017.07.058)
+- [ ] Feldman, Grigorescu, Reyzin, Vempala, Xiao (2017), [Statistical algorithms and a lower bound for detecting planted cliques](https://doi.org/10.1145/3046674)
 - [ ] McDiarmid, Skerman (2018), [Modularity of regular and treelike graphs](https://doi.org/10.1093/comnet/cnx046)
 - [ ] ★ McDiarmid, Skerman (2020), [Modularity of Erdős-Rényi random graphs](https://doi.org/10.1002/rsa.20910)
 - [ ] Kamiński, Pankratz, Prałat, Théberge (2022), [Modularity of the ABCD random graph model with community structure](https://doi.org/10.1093/comnet/cnac050)
 - [ ] Chellig, Fountoulakis, Skerman (2022), [The modularity of random graphs on the hyperbolic plane](https://doi.org/10.1093/comnet/cnab051)
+- [ ] Giroire, Nisse, Trolliet, Sulkowska (2022), [Preferential attachment hypergraph with high modularity](https://doi.org/10.1017/nws.2022.35)
+- [ ] Lichev, Mitsche (2022), [On the modularity of 3-regular random graphs and random graphs with given degree sequences](https://doi.org/10.1002/rsa.21080)
 - [ ] Balogh, Kovács, Palla (2023), [Maximally modular structure of growing hyperbolic networks](https://doi.org/10.1038/s42005-023-01182-4)
+- [ ] van der Hofstad, van der Hoorn, Maitra (2023), [Local limits of spatial inhomogeneous random graphs](https://doi.org/10.1017/apr.2022.61)
 - [ ] Barrett, Kamiński, Prałat, Théberge (2025), [Self-similarity of communities of the ABCD model](https://doi.org/10.1016/j.tcs.2024.115012)
+- [ ] Rybarczyk, Sulkowska (2026), [Modularity of Preferential Attachment Graphs](https://doi.org/10.4230/LIPIcs.STACS.2026.76)
+
+### 6. Subgraph counts and motifs
+
+- [ ] ★ Ruciński (1988), [When are small subgraphs of a random graph normally distributed?](https://doi.org/10.1007/bf00718031)
+- [ ] Itzkovitz, Milo, Kashtan, Ziv, Alon (2003), [Subgraphs in random networks](https://doi.org/10.1103/PhysRevE.68.026127)
+- [ ] Picard, Daudin, Koskas, Schbath, Robin (2008), [Assessing the Exceptionality of Network Motifs](https://doi.org/10.1089/cmb.2007.0137)
+- [ ] Bhattacharyya, Bickel (2015), [Subsampling bootstrap of count features of networks](https://doi.org/10.1214/15-aos1338)
+- [ ] Kaur, Röllin (2021), [Higher-order fluctuations in dense random graph models](https://doi.org/10.1214/21-ejp708)
+- [ ] Bhattacharya, Das, Mukherjee (2022), [Motif estimation via subgraph sampling: The fourth-moment phenomenon](https://doi.org/10.1214/21-aos2134)
+- [ ] Bhattacharya, Chatterjee, Janson (2023), [Fluctuations of subgraph counts in graphon based random graphs](https://doi.org/10.1017/s0963548322000335)
+
+### 7. Percolation
+
+- [ ] Burton, Keane (1989), [Density and uniqueness in percolation](https://doi.org/10.1007/bf01217735)
+- [ ] Lyons (1990), [Random Walks and Percolation on Trees](https://doi.org/10.1214/aop/1176990730)
+- [ ] Bollobás, Kohayakawa, Łuczak (1992), [The Evolution of Random Subgraphs of the Cube](https://doi.org/10.1002/rsa.3240030106)
+- [ ] Benjamini, Pemantle, Peres (1998), [Unpredictable paths and percolation](https://doi.org/10.1214/aop/1022855749)
+- [ ] Benjamini, Lyons, Peres, Schramm (1999), [Group-invariant Percolation on Graphs](https://doi.org/10.1007/s000390050080)
+- [ ] Janson (1999), [One, Two and Three Times log n/n for Paths in a Complete Graph with Random Weights](https://doi.org/10.1017/s0963548399003892)
+- [ ] ★ Callaway, Newman, Strogatz, Watts (2000), [Network Robustness and Fragility: Percolation on Random Graphs](https://doi.org/10.1103/PhysRevLett.85.5468)
+- [ ] Cohen, Erez, ben-Avraham, Havlin (2000), [Resilience of the Internet to Random Breakdowns](https://doi.org/10.1103/PhysRevLett.85.4626)
+- [ ] Moore, Newman (2000), [Exact solution of site and bond percolation on small-world networks](https://doi.org/10.1103/PhysRevE.62.7059)
+- [ ] ★ Alon, Benjamini, Stacey (2004), [Percolation on finite graphs and isoperimetric inequalities](https://doi.org/10.1214/009117904000000414)
+- [ ] Bollobás, Riordan (2004), [Robustness and Vulnerability of Scale-Free Random Graphs](https://doi.org/10.1080/15427951.2004.10129080)
+- [ ] Frieze, Krivelevich, Martin (2004), [The emergence of a giant component in random subgraphs of pseudo-random graphs](https://doi.org/10.1002/rsa.10100)
+- [ ] Borgs, Chayes, van der Hofstad, Slade, Spencer (2005), [Random subgraphs of finite graphs: I. The scaling window under the triangle condition](https://doi.org/10.1002/rsa.20051)
+- [ ] Derényi, Palla, Vicsek (2005), [Clique Percolation in Random Networks](https://doi.org/10.1103/PhysRevLett.94.160202)
+- [ ] Balogh, Peres, Pete (2006), [Bootstrap Percolation on Infinite Trees and Non-Amenable Groups](https://doi.org/10.1017/s0963548306007619)
+- [ ] Borgs, Chayes, van der Hofstad, Slade, Spencer (2006), [Random subgraphs of finite graphs: III. The phase transition for the n-cube](https://doi.org/10.1007/s00493-006-0022-1)
+- [ ] Fountoulakis (2007), [Percolation on Sparse Random Graphs with Given Degree Sequence](https://doi.org/10.1080/15427951.2007.10129148)
+- [ ] Pittel (2008), [Edge percolation on a random regular graph of low degree](https://doi.org/10.1214/07-aop361)
+- [ ] Achlioptas, D'Souza, Spencer (2009), [Explosive Percolation in Random Networks](https://doi.org/10.1126/science.1167782)
+- [ ] Bollobás, Riordan (2009), [Clique percolation](https://doi.org/10.1002/rsa.20270)
+- [ ] Janson (2009), [On percolation in random graphs with given vertex degrees](https://doi.org/10.1214/ejp.v14-603)
+- [ ] Nachmias (2009), [Mean-Field Conditions for Percolation on Finite Graphs](https://doi.org/10.1007/s00039-009-0032-4)
+- [ ] Amini (2010), [Bootstrap Percolation and Diffusion in Random Graphs with Given Vertex Degrees](https://doi.org/10.37236/297)
+- [ ] Bhamidi, van der Hofstad, Hooghiemstra (2010), [First passage percolation on random graphs with finite mean degrees](https://doi.org/10.1214/09-aap666)
+- [ ] Bollobás, Borgs, Chayes, Riordan (2010), [Percolation on dense graph sequences](https://doi.org/10.1214/09-aop478)
+- [ ] Nachmias, Peres (2010), [Critical percolation on random regular graphs](https://doi.org/10.1002/rsa.20277)
+- [ ] Janson, Łuczak, Turova, Vallier (2012), [Bootstrap percolation on the random graph G(n,p)](https://doi.org/10.1214/11-aap822)
+- [ ] Riordan, Warnke (2012), [Achlioptas process phase transitions are continuous](https://doi.org/10.1214/11-aap798)
+- [ ] Deijfen, van der Hofstad, Hooghiemstra (2013), [Scale-free percolation](https://doi.org/10.1214/12-aihp480)
+- [ ] Hamilton, Pryadko (2014), [Tight Lower Bound for Percolation Threshold on an Infinite Graph](https://doi.org/10.1103/PhysRevLett.113.208701)
+- [ ] Karrer, Newman, Zdeborová (2014), [Percolation on Sparse Networks](https://doi.org/10.1103/PhysRevLett.113.208702)
+- [ ] Duminil-Copin, Tassion (2016), [A New Proof of the Sharpness of the Phase Transition for Bernoulli Percolation and the Ising Model](https://doi.org/10.1007/s00220-015-2480-z)
+- [ ] Heydenreich, Hulshof, Jorritsma (2017), [Structures in supercritical scale-free percolation](https://doi.org/10.1214/16-aap1270)
+- [ ] van der Hofstad, Pandey (2024), [Connectivity of random graphs after centrality-based vertex removal](https://doi.org/10.1017/jpr.2023.106)
 
 <!-- END catalog:papers -->
 

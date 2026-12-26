@@ -1646,7 +1646,8 @@ title = "Percolation processes: I. Crystals and mazes"
 url = "https://doi.org/10.1017/s0305004100032680"
 kind = "theory"
 root = "Broadbent1957"
-status = "todo"
+status = "formalized"
+commit = "b3682f05d39ab0f47d0483349a164e55fd69abd3"
 starred = true
 
 [[paper]]

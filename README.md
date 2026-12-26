@@ -31,8 +31,8 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [4. Graph limits](#4-graph-limits) | 20 | 0 | 0 | 0 | 20 |
 | [5. Geometry and planted structure](#5-geometry-and-planted-structure) | 18 | 0 | 0 | 0 | 18 |
 | [6. Subgraph counts and motifs](#6-subgraph-counts-and-motifs) | 10 | 0 | 0 | 0 | 10 |
-| [7. Percolation](#7-percolation) | 48 | 0 | 0 | 0 | 48 |
-| **All** | **174** | **1** | **0** | **1** | **172** |
+| [7. Percolation](#7-percolation) | 48 | 1 | 0 | 0 | 47 |
+| **All** | **174** | **2** | **0** | **1** | **171** |
 
 <!-- END catalog:summary -->
 
@@ -194,7 +194,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 7. Percolation
 
-- [ ] ★ Broadbent, Hammersley (1957), [Percolation processes: I. Crystals and mazes](https://doi.org/10.1017/s0305004100032680)
+- [x] ★ Broadbent, Hammersley (1957), [Percolation processes: I. Crystals and mazes](https://doi.org/10.1017/s0305004100032680): [lean4-broadbent1957](https://github.com/formal-network-science/lean4-broadbent1957)
 - [ ] Hammersley (1957), [Percolation Processes: Lower Bounds for the Critical Probability](https://doi.org/10.1214/aoms/1177706894)
 - [ ] Harris (1960), [A lower bound for the critical probability in a certain percolation process](https://doi.org/10.1017/s0305004100034241)
 - [ ] Chalupa, Leath, Reich (1979), [Bootstrap percolation on a Bethe lattice](https://doi.org/10.1088/0022-3719/12/1/008)

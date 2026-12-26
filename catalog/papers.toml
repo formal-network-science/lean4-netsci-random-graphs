@@ -129,7 +129,7 @@ url = "https://static.renyi.hu/~p_erdos/1960-10.pdf"
 kind = "theory"
 root = "Erdos1960"
 status = "formalized"
-commit = "0d5b74b3ee5146700ccdf29cd1970a5502bbcda9"
+commit = "9af9bc5f2523fa18cfc5d899507963fdc467ee25"
 note = "Publications of the Mathematical Institute of the Hungarian Academy of Sciences 5 (1960), 17-61."
 starred = true
 
@@ -1647,7 +1647,7 @@ url = "https://doi.org/10.1017/s0305004100032680"
 kind = "theory"
 root = "Broadbent1957"
 status = "formalized"
-commit = "b3682f05d39ab0f47d0483349a164e55fd69abd3"
+commit = "1d2dbdf6dd41c822803904a3be1d2087f31017c6"
 starred = true
 
 [[paper]]
